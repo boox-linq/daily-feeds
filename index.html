@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bản tin mỗi ngày</title>
+<link rel="alternate" type="application/rss+xml" title="Bản tin AI" href="./ai.xml">
+<link rel="alternate" type="application/rss+xml" title="Game mobile mới" href="./mobile-games.xml">
+<link rel="alternate" type="application/rss+xml" title="Tiểu thuyết Trung Quốc" href="./chinese-novels.xml">
+<link rel="alternate" type="application/rss+xml" title="Phim AI lồng tiếng Việt" href="./ai-films.xml">
+<style>:root{color-scheme:light dark}body{font:1rem/1.55 system-ui,sans-serif;max-width:52rem;padding:2rem 1rem;margin:auto}h1{font-size:clamp(2rem,6vw,3rem);margin:0}header{margin-bottom:2rem}section{border-top:1px solid GrayText;padding:1rem 0}h2{margin:.2rem 0}p{white-space:pre-line;overflow-wrap:anywhere}article{margin:1rem 0}a{text-underline-offset:.2em}</style></head>
+<body><header><h1>Bản tin mỗi ngày</h1><p>Đọc bản mới nhất ở đây hoặc thêm đường dẫn RSS vào ứng dụng đọc tin.</p></header><main>
+<section id="ai"><h2>Bản tin AI</h2><p>Tin AI về lập trình, tạo video và kiếm tiền.</p><a href="./ai.xml">Link RSS</a><div class="latest" aria-live="polite"></div></section>
+<section id="mobile-games"><h2>Game mobile mới</h2><p>Game Android và iOS mới phát hành, ưu tiên gacha.</p><a href="./mobile-games.xml">Link RSS</a><div class="latest" aria-live="polite"></div></section>
+<section id="chinese-novels"><h2>Tiểu thuyết Trung Quốc</h2><p>Truyện đô thị và huyền huyễn trên 200 chương.</p><a href="./chinese-novels.xml">Link RSS</a><div class="latest" aria-live="polite"></div></section>
+<section id="ai-films"><h2>Phim AI lồng tiếng Việt</h2><p>Phim AI Trung Quốc trên YouTube, có thoại tiếng Việt và dài hơn 3 giờ.</p><a href="./ai-films.xml">Link RSS</a><div class="latest" aria-live="polite"></div></section>
+</main><script>
+for(const link of document.querySelectorAll("section a")){
+const output=link.parentElement.querySelector(".latest");
+fetch(link.href).then(r=>{if(!r.ok)throw Error();return r.text()}).then(t=>{
+const doc=new DOMParser().parseFromString(t,"application/xml");if(doc.querySelector("parsererror"))throw Error();
+const items=Array.from(doc.querySelectorAll("item")).slice(0,3);if(!items.length){output.textContent="Chưa có mục mới.";return;}
+for(const item of items){const a=document.createElement("article"),h=document.createElement("h3"),p=document.createElement("p");h.textContent=item.querySelector("title").textContent;p.textContent=item.querySelector("description").textContent;const raw=item.querySelector("link")?.textContent;let source=null;try{const url=new URL(raw);if(url.protocol==="https:"&&url.href.split("#")[0]!==location.href.split("#")[0]){source=document.createElement("a");source.href=url.href;source.textContent="Mở nguồn";source.rel="noopener noreferrer";}}catch{}a.append(h,p);if(source)a.append(source);output.append(a);}
+}).catch(()=>{output.textContent="Chưa tải được bản tin.";});
+}
+</script></body></html>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Bản tin AI</title>
+<link>https://boox-linq.github.io/daily-feeds/#ai</link>
+<description>Tin AI về lập trình, tạo video và kiếm tiền.</description>
+<language>vi</language>
+<atom:link href="https://boox-linq.github.io/daily-feeds/ai.xml" rel="self" type="application/rss+xml"/>
+<lastBuildDate>Fri, 04 Dec 2026 09:29:00 GMT</lastBuildDate>
+<item>
+<title>AI ngày 4/12/2026: Claude Code 2.1.336 và Gemini Omni 1.2 Flash</title>
+<link>https://boox-linq.github.io/daily-feeds/#ai</link>
+<guid isPermaLink="false">https://boox-linq.github.io/daily-feeds/#ai-2026-12-04</guid>
+<pubDate>Fri, 04 Dec 2026 09:17:00 GMT</pubDate>
+<description>Claude Code 2.1.336 sửa lỗi trên Windows khiến script và tiến trình con vẫn chạy sau khi dừng lệnh Bash. Release notes: https://github.com/anthropics/claude-code/releases/tag/v2.1.336
+
+Từ ngày 3/12, Google định tuyến yêu cầu Gemini Omni 1.1 Flash sang 1.2 Flash. Bản 1.2 hỗ trợ tạo clip tối đa 15 giây và dùng tới 6 ảnh tham chiếu để cải thiện tính nhất quán. Changelog: https://aistudio.google.com/docs/changelog</description>
+</item>
+</channel>
+</rss>
