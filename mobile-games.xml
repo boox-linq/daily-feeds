@@ -1,101 +1,129 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
 <title>Game mobile mới</title>
 <link>https://boox-linq.github.io/daily-feeds/#mobile-games</link>
 <description>Game Android và iOS mới phát hành, ưu tiên gacha.</description>
 <language>vi</language>
 <atom:link href="https://boox-linq.github.io/daily-feeds/mobile-games.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Fri, 04 Dec 2026 09:29:00 GMT</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 09:51:00 GMT</lastBuildDate>
 <item>
 <title>Petit Planet</title>
 <link>https://planet.hoyoverse.com/en-us/news?detail=167464</link>
 <guid isPermaLink="false">https://planet.hoyoverse.com/en-us/news?detail=167464</guid>
 <pubDate>Fri, 04 Dec 2026 09:29:00 GMT</pubDate>
-<description>Phát hành: 4/12/2026. Toàn cầu; Android, iOS và PC.
+<description>Game mô phỏng đời sống trên hành tinh riêng. Có vật phẩm ngẫu nhiên, nhưng trọng tâm là khám phá và trang trí chứ không phải gacha chiến đấu.
 
-Game mô phỏng đời sống trên hành tinh riêng. Có vật phẩm ngẫu nhiên, nhưng trọng tâm là khám phá và trang trí chứ không phải gacha chiến đấu.</description>
+Phát hành: 4/12/2026. Toàn cầu; Android, iOS và PC.</description>
+<content:encoded><![CDATA[<p>Game mô phỏng đời sống trên hành tinh riêng. Có vật phẩm ngẫu nhiên, nhưng trọng tâm là khám phá và trang trí chứ không phải gacha chiến đấu.</p><p>Phát hành: 4/12/2026. Toàn cầu; Android, iOS và PC.</p><p><img src="https://play-lh.googleusercontent.com/8diF-V_8QsYhBMOsTpWeRDrbwqeNOdrhvuUzd79lCj-oQCT2vTo6SMiaFRue4TsAk7ec5RC90uUu9QVoW_3m6tw=w526-h296" alt="Petit Planet" referrerpolicy="no-referrer"></p><p><a href="https://planet.hoyoverse.com/en-us/news?detail=167464">Mở nguồn</a></p>]]></content:encoded>
+<media:thumbnail url="https://play-lh.googleusercontent.com/8diF-V_8QsYhBMOsTpWeRDrbwqeNOdrhvuUzd79lCj-oQCT2vTo6SMiaFRue4TsAk7ec5RC90uUu9QVoW_3m6tw=w526-h296"/>
+<media:content url="https://play-lh.googleusercontent.com/8diF-V_8QsYhBMOsTpWeRDrbwqeNOdrhvuUzd79lCj-oQCT2vTo6SMiaFRue4TsAk7ec5RC90uUu9QVoW_3m6tw=w526-h296" medium="image"/>
 </item>
 <item>
 <title>Sangokushi Senkiban (三國志・戰棋版)</title>
 <link>https://en.koeitecmo.co.jp/news/docs/news_20261201_02.pdf</link>
 <guid isPermaLink="false">https://en.koeitecmo.co.jp/news/docs/news_20261201_02.pdf</guid>
 <pubDate>Fri, 04 Dec 2026 09:29:00 GMT</pubDate>
-<description>Phát hành: 1/12/2026. Bản Nhật xác nhận trên Android và iOS; có bản tiếng Trung phồn thể trên Android.
+<description>Game chiến thuật theo lượt bối cảnh Tam Quốc, trọng tâm là sưu tập tướng và bố trí đội hình.
 
-Game chiến thuật theo lượt bối cảnh Tam Quốc, trọng tâm là sưu tập tướng và bố trí đội hình.</description>
+Phát hành: 1/12/2026. Bản Nhật xác nhận trên Android và iOS; có bản tiếng Trung phồn thể trên Android.</description>
+<content:encoded><![CDATA[<p>Game chiến thuật theo lượt bối cảnh Tam Quốc, trọng tâm là sưu tập tướng và bố trí đội hình.</p><p>Phát hành: 1/12/2026. Bản Nhật xác nhận trên Android và iOS; có bản tiếng Trung phồn thể trên Android.</p><p><img src="https://play-lh.googleusercontent.com/pcsb/AEecphbUmUalmxfjM10IdbXl2nmXlL6dCHpayzqORXafhO2akw7LhchCSlrCNN6HoeWbjQLjNTzfiWA-dvZmWsPKrSM3b9GblSQ=w526-h296" alt="Sangokushi Senkiban (三國志・戰棋版)" referrerpolicy="no-referrer"></p><p><a href="https://en.koeitecmo.co.jp/news/docs/news_20261201_02.pdf">Mở nguồn</a></p>]]></content:encoded>
+<media:thumbnail url="https://play-lh.googleusercontent.com/pcsb/AEecphbUmUalmxfjM10IdbXl2nmXlL6dCHpayzqORXafhO2akw7LhchCSlrCNN6HoeWbjQLjNTzfiWA-dvZmWsPKrSM3b9GblSQ=w526-h296"/>
+<media:content url="https://play-lh.googleusercontent.com/pcsb/AEecphbUmUalmxfjM10IdbXl2nmXlL6dCHpayzqORXafhO2akw7LhchCSlrCNN6HoeWbjQLjNTzfiWA-dvZmWsPKrSM3b9GblSQ=w526-h296" medium="image"/>
 </item>
 <item>
 <title>Azur Promilia</title>
 <link>https://peak.nexon.com/post/3156</link>
 <guid isPermaLink="false">https://peak.nexon.com/post/3156</guid>
 <pubDate>Fri, 04 Dec 2026 09:29:00 GMT</pubDate>
-<description>Phát hành: 26/11/2026. Hàn Quốc; Android, iOS và PC.
+<description>RPG thế giới mở với các sinh vật đồng hành có thể giúp người chơi khám phá và chiến đấu.
 
-RPG thế giới mở với các sinh vật đồng hành có thể giúp người chơi khám phá và chiến đấu.</description>
+Phát hành: 26/11/2026. Hàn Quốc; Android, iOS và PC.</description>
+<content:encoded><![CDATA[<p>RPG thế giới mở với các sinh vật đồng hành có thể giúp người chơi khám phá và chiến đấu.</p><p>Phát hành: 26/11/2026. Hàn Quốc; Android, iOS và PC.</p><p><img src="https://peak-file.nexon.com/uploads/20261129_0759_f82e4454.png" alt="Azur Promilia" referrerpolicy="no-referrer"></p><p><a href="https://peak.nexon.com/post/3156">Mở nguồn</a></p>]]></content:encoded>
+<media:thumbnail url="https://peak-file.nexon.com/uploads/20261129_0759_f82e4454.png"/>
+<media:content url="https://peak-file.nexon.com/uploads/20261129_0759_f82e4454.png" medium="image"/>
 </item>
 <item>
 <title>DIGIMON ALYSION</title>
 <link>https://www.digimon-alysion.com/en/news/011.php</link>
 <guid isPermaLink="false">https://www.digimon-alysion.com/en/news/011.php</guid>
 <pubDate>Fri, 04 Dec 2026 09:29:00 GMT</pubDate>
-<description>Phát hành: 25/11/2026. Quốc tế; Android và iOS.
+<description>Game thẻ bài Digimon kỹ thuật số, tập trung vào xây bộ bài và đấu thẻ.
 
-Game thẻ bài Digimon kỹ thuật số, tập trung vào xây bộ bài và đấu thẻ.</description>
+Phát hành: 25/11/2026. Quốc tế; Android và iOS.</description>
+<content:encoded><![CDATA[<p>Game thẻ bài Digimon kỹ thuật số, tập trung vào xây bộ bài và đấu thẻ.</p><p>Phát hành: 25/11/2026. Quốc tế; Android và iOS.</p><p><img src="https://www.digimon-alysion.com/en/images/news/011/img_01.webp" alt="DIGIMON ALYSION" referrerpolicy="no-referrer"></p><p><a href="https://www.digimon-alysion.com/en/news/011.php">Mở nguồn</a></p>]]></content:encoded>
+<media:thumbnail url="https://www.digimon-alysion.com/en/images/news/011/img_01.webp"/>
+<media:content url="https://www.digimon-alysion.com/en/images/news/011/img_01.webp" medium="image"/>
 </item>
 <item>
 <title>THE GUARDIANS</title>
 <link>https://www.newswire.co.kr/newsRead.php?no=1047455</link>
 <guid isPermaLink="false">https://www.newswire.co.kr/newsRead.php?no=1047455</guid>
 <pubDate>Fri, 04 Dec 2026 09:29:00 GMT</pubDate>
-<description>Nhà phát hành công bố mở chính thức tại Hàn Quốc và quốc tế ngày 18/11/2026. Có trên Android và iOS.
+<description>MMORPG hành động với các hộ vệ có kỹ năng riêng để phối hợp vượt ải. Android: https://play.google.com/store/apps/details?gl=us&amp;hl=en&amp;id=com.valofe.guardians
 
-MMORPG hành động với các hộ vệ có kỹ năng riêng để phối hợp vượt ải. Android: https://play.google.com/store/apps/details?gl=us&amp;hl=en&amp;id=com.valofe.guardians</description>
+Nhà phát hành công bố mở chính thức tại Hàn Quốc và quốc tế ngày 18/11/2026. Có trên Android và iOS.</description>
+<content:encoded><![CDATA[<p>MMORPG hành động với các hộ vệ có kỹ năng riêng để phối hợp vượt ải. Android: <a href="https://play.google.com/store/apps/details?gl=us&amp;hl=en&amp;id=com.valofe.guardians">https://play.google.com/store/apps/details?gl=us&amp;hl=en&amp;id=com.valofe.guardians</a></p><p>Nhà phát hành công bố mở chính thức tại Hàn Quốc và quốc tế ngày 18/11/2026. Có trên Android và iOS.</p><p><img src="https://play-lh.googleusercontent.com/YzId7qgiQR0HqXX2cc2odmxOCjAH9U6d6fkSXurE05Ok0I2SOlg5306_SOkqE4Tya_ySCBbvzuo00iGB4x0q7g=w526-h296" alt="THE GUARDIANS" referrerpolicy="no-referrer"></p><p><a href="https://www.newswire.co.kr/newsRead.php?no=1047455">Mở nguồn</a></p>]]></content:encoded>
+<media:thumbnail url="https://play-lh.googleusercontent.com/YzId7qgiQR0HqXX2cc2odmxOCjAH9U6d6fkSXurE05Ok0I2SOlg5306_SOkqE4Tya_ySCBbvzuo00iGB4x0q7g=w526-h296"/>
+<media:content url="https://play-lh.googleusercontent.com/YzId7qgiQR0HqXX2cc2odmxOCjAH9U6d6fkSXurE05Ok0I2SOlg5306_SOkqE4Tya_ySCBbvzuo00iGB4x0q7g=w526-h296" medium="image"/>
 </item>
 <item>
 <title>Transformers: Eternal War</title>
 <link>https://yodo1.cn/en/blog/transformers-eternal-war-global-launch</link>
 <guid isPermaLink="false">https://yodo1.cn/en/blog/transformers-eternal-war-global-launch</guid>
 <pubDate>Fri, 04 Dec 2026 09:29:00 GMT</pubDate>
-<description>Phát hành: 12/11/2026. Quốc tế; Android và iOS.
+<description>RPG chiến thuật nhàn rỗi, chiêu mộ Autobots và Decepticons để lập đội.
 
-RPG chiến thuật nhàn rỗi, chiêu mộ Autobots và Decepticons để lập đội.</description>
+Phát hành: 12/11/2026. Quốc tế; Android và iOS.</description>
+<content:encoded><![CDATA[<p>RPG chiến thuật nhàn rỗi, chiêu mộ Autobots và Decepticons để lập đội.</p><p>Phát hành: 12/11/2026. Quốc tế; Android và iOS.</p><p><img src="https://play-lh.googleusercontent.com/VoVLzNgMM9tniE5_txzSMUH79wOkflT_zeKVCiwcOzZ8F2P-3ONsNjOeQR1OhCLDGV6IUnFE4ygT7wIYqOiZ=w526-h296" alt="Transformers: Eternal War" referrerpolicy="no-referrer"></p><p><a href="https://yodo1.cn/en/blog/transformers-eternal-war-global-launch">Mở nguồn</a></p>]]></content:encoded>
+<media:thumbnail url="https://play-lh.googleusercontent.com/VoVLzNgMM9tniE5_txzSMUH79wOkflT_zeKVCiwcOzZ8F2P-3ONsNjOeQR1OhCLDGV6IUnFE4ygT7wIYqOiZ=w526-h296"/>
+<media:content url="https://play-lh.googleusercontent.com/VoVLzNgMM9tniE5_txzSMUH79wOkflT_zeKVCiwcOzZ8F2P-3ONsNjOeQR1OhCLDGV6IUnFE4ygT7wIYqOiZ=w526-h296" medium="image"/>
 </item>
 <item>
 <title>UnGodly</title>
 <link>https://play.google.com/store/apps/details?id=com.azragames.ungodly</link>
 <guid isPermaLink="false">https://play.google.com/store/apps/details?id=com.azragames.ungodly</guid>
 <pubDate>Fri, 04 Dec 2026 09:29:00 GMT</pubDate>
-<description>Phát hành: 11/11/2026. Android và iOS.
+<description>Action RPG dark fantasy, xây đội hình từ các anh hùng có thể sưu tập.
 
-Action RPG dark fantasy, xây đội hình từ các anh hùng có thể sưu tập.</description>
+Phát hành: 11/11/2026. Android và iOS.</description>
+<content:encoded><![CDATA[<p>Action RPG dark fantasy, xây đội hình từ các anh hùng có thể sưu tập.</p><p>Phát hành: 11/11/2026. Android và iOS.</p><p><img src="https://play-lh.googleusercontent.com/C2KvivrYe-v6uxaYYbzZXzC3DV1nQR0S6s60j1YpM_30ULUHyBpMOda08KyBov_NHxBja2bDfpgrtuuyAWW29w=w526-h296" alt="UnGodly" referrerpolicy="no-referrer"></p><p><a href="https://play.google.com/store/apps/details?id=com.azragames.ungodly">Mở nguồn</a></p>]]></content:encoded>
+<media:thumbnail url="https://play-lh.googleusercontent.com/C2KvivrYe-v6uxaYYbzZXzC3DV1nQR0S6s60j1YpM_30ULUHyBpMOda08KyBov_NHxBja2bDfpgrtuuyAWW29w=w526-h296"/>
+<media:content url="https://play-lh.googleusercontent.com/C2KvivrYe-v6uxaYYbzZXzC3DV1nQR0S6s60j1YpM_30ULUHyBpMOda08KyBov_NHxBja2bDfpgrtuuyAWW29w=w526-h296" medium="image"/>
 </item>
 <item>
 <title>Booster Pack Heroes</title>
 <link>https://funday-games.itch.io/booster-pack-heroes/devlog/1668316/launch-date-announce-demo-update</link>
 <guid isPermaLink="false">https://funday-games.itch.io/booster-pack-heroes/devlog/1668316/launch-date-announce-demo-update</guid>
 <pubDate>Fri, 04 Dec 2026 09:29:00 GMT</pubDate>
-<description>Phát hành: 10/11/2026. Android, iOS và PC.
+<description>Game mua một lần, mở gói thẻ ngẫu nhiên để xây bộ bài. Không phải gacha banner trả phí.
 
-Game mua một lần, mở gói thẻ ngẫu nhiên để xây bộ bài. Không phải gacha banner trả phí.</description>
+Phát hành: 10/11/2026. Android, iOS và PC.</description>
+<content:encoded><![CDATA[<p>Game mua một lần, mở gói thẻ ngẫu nhiên để xây bộ bài. Không phải gacha banner trả phí.</p><p>Phát hành: 10/11/2026. Android, iOS và PC.</p><p><a href="https://funday-games.itch.io/booster-pack-heroes/devlog/1668316/launch-date-announce-demo-update">Mở nguồn</a></p>]]></content:encoded>
 </item>
 <item>
 <title>KOF: Legend</title>
 <link>https://apps.apple.com/sg/app/kof-legend/id6791082427</link>
 <guid isPermaLink="false">https://apps.apple.com/sg/app/kof-legend/id6791082427</guid>
 <pubDate>Fri, 04 Dec 2026 09:29:00 GMT</pubDate>
-<description>Mở tại một số thị trường Đông Nam Á và Đài Loan, Hồng Kông, Ma Cao từ 4/11/2026; có trên Android và iOS. Bản iOS có tiếng Anh, Trung giản thể và Trung phồn thể.
+<description>RPG thẻ bài nhàn rỗi, thu thập võ sĩ The King of Fighters và phối đội hình theo tương khắc.
 
-RPG thẻ bài nhàn rỗi, thu thập võ sĩ The King of Fighters và phối đội hình theo tương khắc.</description>
+Mở tại một số thị trường Đông Nam Á và Đài Loan, Hồng Kông, Ma Cao từ 4/11/2026; có trên Android và iOS. Bản iOS có tiếng Anh, Trung giản thể và Trung phồn thể.</description>
+<content:encoded><![CDATA[<p>RPG thẻ bài nhàn rỗi, thu thập võ sĩ The King of Fighters và phối đội hình theo tương khắc.</p><p>Mở tại một số thị trường Đông Nam Á và Đài Loan, Hồng Kông, Ma Cao từ 4/11/2026; có trên Android và iOS. Bản iOS có tiếng Anh, Trung giản thể và Trung phồn thể.</p><p><img src="https://play-lh.googleusercontent.com/nTNc7nTD7TJEfk7vnloFfrVFE7hjJZelKWSuP25JrGRQv1iNIDV2lWm04WggcbMci_2PkW-gtn8JKS6MPdL2=w526-h296" alt="KOF: Legend" referrerpolicy="no-referrer"></p><p><a href="https://apps.apple.com/sg/app/kof-legend/id6791082427">Mở nguồn</a></p>]]></content:encoded>
+<media:thumbnail url="https://play-lh.googleusercontent.com/nTNc7nTD7TJEfk7vnloFfrVFE7hjJZelKWSuP25JrGRQv1iNIDV2lWm04WggcbMci_2PkW-gtn8JKS6MPdL2=w526-h296"/>
+<media:content url="https://play-lh.googleusercontent.com/nTNc7nTD7TJEfk7vnloFfrVFE7hjJZelKWSuP25JrGRQv1iNIDV2lWm04WggcbMci_2PkW-gtn8JKS6MPdL2=w526-h296" medium="image"/>
 </item>
 <item>
 <title>Aniimo</title>
 <link>https://www.aniimo.com/zh-tw/newslist/detail/100147</link>
 <guid isPermaLink="false">https://www.aniimo.com/zh-tw/newslist/detail/100147</guid>
 <pubDate>Fri, 04 Dec 2026 09:29:00 GMT</pubDate>
-<description>Phát hành: 23/9/2026. Toàn cầu; Android và iOS.
+<description>Sưu tập sinh vật, xây liên kết và biến đổi để dùng khả năng của chúng khi khám phá.
 
-Sưu tập sinh vật, xây liên kết và biến đổi để dùng khả năng của chúng khi khám phá.</description>
+Phát hành: 23/9/2026. Toàn cầu; Android và iOS.</description>
+<content:encoded><![CDATA[<p>Sưu tập sinh vật, xây liên kết và biến đổi để dùng khả năng của chúng khi khám phá.</p><p>Phát hành: 23/9/2026. Toàn cầu; Android và iOS.</p><p><img src="https://worldx-website-cdn.aniimo.com/official-website/worldx-global-stage/office/aniimo/en%20%283%29_RhYEzeDY.png" alt="Aniimo" referrerpolicy="no-referrer"></p><p><a href="https://www.aniimo.com/zh-tw/newslist/detail/100147">Mở nguồn</a></p>]]></content:encoded>
+<media:thumbnail url="https://worldx-website-cdn.aniimo.com/official-website/worldx-global-stage/office/aniimo/en%20%283%29_RhYEzeDY.png"/>
+<media:content url="https://worldx-website-cdn.aniimo.com/official-website/worldx-global-stage/office/aniimo/en%20%283%29_RhYEzeDY.png" medium="image"/>
 </item>
 </channel>
 </rss>
