@@ -6,7 +6,19 @@
 <description>Tin AI về lập trình, tạo video và kiếm tiền.</description>
 <language>vi</language>
 <atom:link href="https://boox-linq.github.io/daily-feeds/ai.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Fri, 04 Dec 2026 09:51:00 GMT</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 01:00:00 GMT</lastBuildDate>
+<item>
+<title>AI ngày 5/12/2026: Codex CLI 0.174.0 và Claude Code 2.1.337</title>
+<link>https://boox-linq.github.io/daily-feeds/#ai</link>
+<guid isPermaLink="false">https://boox-linq.github.io/daily-feeds/#ai-2026-12-05</guid>
+<pubDate>Sat, 05 Dec 2026 01:00:00 GMT</pubDate>
+<description>Codex CLI 0.174.0 mở phiên Cloud từ terminal. Bản mới cho phép mở và tiếp tục phiên Codex Cloud từ terminal, đồng thời chọn môi trường cho phiên mới. Hữu ích nếu muốn chuyển một tác vụ dài sang môi trường từ xa mà không rời CLI. Đây là luồng Cloud, không cấp thêm quyền Gradle hay ADB cho máy cục bộ.
+Nguồn: https://github.com/openai/codex/releases/tag/rust-v0.174.0
+
+Claude Code 2.1.337 cài plugin trực tiếp từ địa chỉ Git. Bản mới cho phép cài plugin từ URL Git hoặc tên owner/repo ngay trong terminal. Desktop, Cloud và Remote Control cũng có tùy chọn chuyển một skill đang chạy xuống nền, trừ khi dùng nhà cung cấp bên thứ ba. Với plugin ngoài, nên kiểm tra repo và quyền yêu cầu trước khi cài.
+Nguồn: https://github.com/anthropics/claude-code/releases/tag/v2.1.337</description>
+<content:encoded><![CDATA[<h3>Codex CLI 0.174.0 mở phiên Cloud từ terminal</h3><p>Bản mới cho phép mở và tiếp tục phiên Codex Cloud từ terminal, đồng thời chọn môi trường cho phiên mới. Hữu ích nếu muốn chuyển một tác vụ dài sang môi trường từ xa mà không rời CLI. Đây là luồng Cloud, không cấp thêm quyền Gradle hay ADB cho máy cục bộ. <a href="https://github.com/openai/codex/releases/tag/rust-v0.174.0">Ghi chú phát hành</a></p><h3>Claude Code 2.1.337 cài plugin trực tiếp từ địa chỉ Git</h3><p>Bản mới cho phép cài plugin từ URL Git hoặc tên owner/repo ngay trong terminal. Desktop, Cloud và Remote Control cũng có tùy chọn chuyển một skill đang chạy xuống nền, trừ khi dùng nhà cung cấp bên thứ ba. Với plugin ngoài, nên kiểm tra repo và quyền yêu cầu trước khi cài. <a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.337">Ghi chú phát hành</a></p>]]></content:encoded>
+</item>
 <item>
 <title>AI ngày 4/12/2026: Claude Code 2.1.336 và Gemini Omni 1.2 Flash</title>
 <link>https://boox-linq.github.io/daily-feeds/#ai</link>
