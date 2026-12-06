@@ -6,43 +6,62 @@
 <description>Tin AI về lập trình, tạo video và kiếm tiền.</description>
 <language>vi</language>
 <atom:link href="https://boox-linq.github.io/daily-feeds/ai.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sun, 06 Dec 2026 01:00:00 GMT</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 08:26:00 GMT</lastBuildDate>
 <item>
-<title>AI ngày 6/12/2026: Google Flow, OpenCode và LocalAI</title>
-<link>https://boox-linq.github.io/daily-feeds/#ai</link>
-<guid isPermaLink="false">https://boox-linq.github.io/daily-feeds/#ai-2026-12-06</guid>
+<title>Google Flow ngừng ba model tạo video</title>
+<link>https://support.google.com/flow/answer/16352836</link>
+<guid isPermaLink="false">https://support.google.com/flow/answer/16352836</guid>
 <pubDate>Sun, 06 Dec 2026 01:00:00 GMT</pubDate>
-<description>Google Flow ngừng ba model tạo video. Google ghi mốc 5/12 cho việc ngừng Veo 3.1 Fast, Veo 3.1 Quality và Omni Flash 1.1 trong Flow, nhưng không công bố giờ chuyển đổi. Dùng Veo 3.1 Lite nếu chỉ cần clip 720p dài 4–8 giây; chọn Omni Flash 1.2 nếu cần chỉnh clip có sẵn hoặc tạo clip tối đa 15 giây với gói Google AI Plus, Pro hoặc Ultra.
-Nguồn: https://support.google.com/flow/answer/16352836
-
-OpenCode 2.4.5 tự nối lại MCP khi rớt kết nối. Công cụ MCP vẫn hiện khi máy chủ mất kết nối tạm thời và sẽ thử kết nối lại ở lần gọi tiếp theo. Phiên mới có thể dùng danh sách công cụ đã lưu, thay vì chờ máy chủ chậm. Hữu ích với phiên coding dài dựa vào MCP.
-Nguồn: https://github.com/anomalyco/opencode/releases/tag/v2.4.5
-
-LocalAI 5.2.0 cho tạo workflow nhiều bước trên máy tự host. Có thể kích hoạt workflow khi có file mới, truyền kết quả qua nhiều bước và chèn bước duyệt trước khi gửi. llama.cpp cũng có thể nạp lần lượt các expert của model MoE khi thiếu VRAM. Đáng thử cho việc phân loại tài liệu nội bộ mà không phải chuyển cả quy trình sang dịch vụ cloud.
-Nguồn: https://github.com/mudler/LocalAI/releases/tag/v5.2.0</description>
-<content:encoded><![CDATA[<h3>Google Flow ngừng ba model tạo video</h3><p>Google ghi mốc 5/12 cho việc ngừng Veo 3.1 Fast, Veo 3.1 Quality và Omni Flash 1.1 trong Flow, nhưng không công bố giờ chuyển đổi. Dùng Veo 3.1 Lite nếu chỉ cần clip 720p dài 4–8 giây; chọn Omni Flash 1.2 nếu cần chỉnh clip có sẵn hoặc tạo clip tối đa 15 giây với gói Google AI Plus, Pro hoặc Ultra. <a href="https://support.google.com/flow/answer/16352836">Nguồn chính thức</a></p><h3>OpenCode 2.4.5 tự nối lại MCP khi rớt kết nối</h3><p>Công cụ MCP vẫn hiện khi máy chủ mất kết nối tạm thời và sẽ thử kết nối lại ở lần gọi tiếp theo. Phiên mới có thể dùng danh sách công cụ đã lưu, thay vì chờ máy chủ chậm. Hữu ích với phiên coding dài dựa vào MCP. <a href="https://github.com/anomalyco/opencode/releases/tag/v2.4.5">Nguồn chính thức</a></p><h3>LocalAI 5.2.0 cho tạo workflow nhiều bước trên máy tự host</h3><p>Có thể kích hoạt workflow khi có file mới, truyền kết quả qua nhiều bước và chèn bước duyệt trước khi gửi. llama.cpp cũng có thể nạp lần lượt các expert của model MoE khi thiếu VRAM. Đáng thử cho việc phân loại tài liệu nội bộ mà không phải chuyển cả quy trình sang dịch vụ cloud. <a href="https://github.com/mudler/LocalAI/releases/tag/v5.2.0">Nguồn chính thức</a></p>]]></content:encoded>
+<description>Google ghi mốc 5/12 cho việc ngừng Veo 3.1 Fast, Veo 3.1 Quality và Omni Flash 1.1 trong Flow, nhưng không công bố giờ chuyển đổi. Dùng Veo 3.1 Lite nếu chỉ cần clip 720p dài 4–8 giây; chọn Omni Flash 1.2 nếu cần chỉnh clip có sẵn hoặc tạo clip tối đa 15 giây với gói Google AI Plus, Pro hoặc Ultra.</description>
+<content:encoded><![CDATA[<p>Google ghi mốc 5/12 cho việc ngừng Veo 3.1 Fast, Veo 3.1 Quality và Omni Flash 1.1 trong Flow, nhưng không công bố giờ chuyển đổi. Dùng Veo 3.1 Lite nếu chỉ cần clip 720p dài 4–8 giây; chọn Omni Flash 1.2 nếu cần chỉnh clip có sẵn hoặc tạo clip tối đa 15 giây với gói Google AI Plus, Pro hoặc Ultra.</p><p><a href="https://support.google.com/flow/answer/16352836">Nguồn chính thức</a></p>]]></content:encoded>
 </item>
 <item>
-<title>AI ngày 5/12/2026: Codex CLI 0.174.0 và Claude Code 2.1.337</title>
-<link>https://boox-linq.github.io/daily-feeds/#ai</link>
-<guid isPermaLink="false">https://boox-linq.github.io/daily-feeds/#ai-2026-12-05</guid>
+<title>OpenCode 2.4.5 tự nối lại MCP khi rớt kết nối</title>
+<link>https://github.com/anomalyco/opencode/releases/tag/v2.4.5</link>
+<guid isPermaLink="false">https://github.com/anomalyco/opencode/releases/tag/v2.4.5</guid>
+<pubDate>Sun, 06 Dec 2026 01:00:00 GMT</pubDate>
+<description>Công cụ MCP vẫn hiện khi máy chủ mất kết nối tạm thời và sẽ thử kết nối lại ở lần gọi tiếp theo. Phiên mới có thể dùng danh sách công cụ đã lưu, thay vì chờ máy chủ chậm. Hữu ích với phiên coding dài dựa vào MCP.</description>
+<content:encoded><![CDATA[<p>Công cụ MCP vẫn hiện khi máy chủ mất kết nối tạm thời và sẽ thử kết nối lại ở lần gọi tiếp theo. Phiên mới có thể dùng danh sách công cụ đã lưu, thay vì chờ máy chủ chậm. Hữu ích với phiên coding dài dựa vào MCP.</p><p><a href="https://github.com/anomalyco/opencode/releases/tag/v2.4.5">Nguồn chính thức</a></p>]]></content:encoded>
+</item>
+<item>
+<title>LocalAI 5.2.0 cho tạo workflow nhiều bước trên máy tự host</title>
+<link>https://github.com/mudler/LocalAI/releases/tag/v5.2.0</link>
+<guid isPermaLink="false">https://github.com/mudler/LocalAI/releases/tag/v5.2.0</guid>
+<pubDate>Sun, 06 Dec 2026 01:00:00 GMT</pubDate>
+<description>Có thể kích hoạt workflow khi có file mới, truyền kết quả qua nhiều bước và chèn bước duyệt trước khi gửi. llama.cpp cũng có thể nạp lần lượt các expert của model MoE khi thiếu VRAM. Đáng thử cho việc phân loại tài liệu nội bộ mà không phải chuyển cả quy trình sang dịch vụ cloud.</description>
+<content:encoded><![CDATA[<p>Có thể kích hoạt workflow khi có file mới, truyền kết quả qua nhiều bước và chèn bước duyệt trước khi gửi. llama.cpp cũng có thể nạp lần lượt các expert của model MoE khi thiếu VRAM. Đáng thử cho việc phân loại tài liệu nội bộ mà không phải chuyển cả quy trình sang dịch vụ cloud.</p><p><a href="https://github.com/mudler/LocalAI/releases/tag/v5.2.0">Nguồn chính thức</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Codex CLI 0.174.0 mở phiên Cloud từ terminal</title>
+<link>https://github.com/openai/codex/releases/tag/rust-v0.174.0</link>
+<guid isPermaLink="false">https://github.com/openai/codex/releases/tag/rust-v0.174.0</guid>
 <pubDate>Sat, 05 Dec 2026 01:00:00 GMT</pubDate>
-<description>Codex CLI 0.174.0 mở phiên Cloud từ terminal. Bản mới cho phép mở và tiếp tục phiên Codex Cloud từ terminal, đồng thời chọn môi trường cho phiên mới. Hữu ích nếu muốn chuyển một tác vụ dài sang môi trường từ xa mà không rời CLI. Đây là luồng Cloud, không cấp thêm quyền Gradle hay ADB cho máy cục bộ.
-Nguồn: https://github.com/openai/codex/releases/tag/rust-v0.174.0
-
-Claude Code 2.1.337 cài plugin trực tiếp từ địa chỉ Git. Bản mới cho phép cài plugin từ URL Git hoặc tên owner/repo ngay trong terminal. Desktop, Cloud và Remote Control cũng có tùy chọn chuyển một skill đang chạy xuống nền, trừ khi dùng nhà cung cấp bên thứ ba. Với plugin ngoài, nên kiểm tra repo và quyền yêu cầu trước khi cài.
-Nguồn: https://github.com/anthropics/claude-code/releases/tag/v2.1.337</description>
-<content:encoded><![CDATA[<h3>Codex CLI 0.174.0 mở phiên Cloud từ terminal</h3><p>Bản mới cho phép mở và tiếp tục phiên Codex Cloud từ terminal, đồng thời chọn môi trường cho phiên mới. Hữu ích nếu muốn chuyển một tác vụ dài sang môi trường từ xa mà không rời CLI. Đây là luồng Cloud, không cấp thêm quyền Gradle hay ADB cho máy cục bộ. <a href="https://github.com/openai/codex/releases/tag/rust-v0.174.0">Ghi chú phát hành</a></p><h3>Claude Code 2.1.337 cài plugin trực tiếp từ địa chỉ Git</h3><p>Bản mới cho phép cài plugin từ URL Git hoặc tên owner/repo ngay trong terminal. Desktop, Cloud và Remote Control cũng có tùy chọn chuyển một skill đang chạy xuống nền, trừ khi dùng nhà cung cấp bên thứ ba. Với plugin ngoài, nên kiểm tra repo và quyền yêu cầu trước khi cài. <a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.337">Ghi chú phát hành</a></p>]]></content:encoded>
+<description>Bản mới cho phép mở và tiếp tục phiên Codex Cloud từ terminal, đồng thời chọn môi trường cho phiên mới. Hữu ích nếu muốn chuyển một tác vụ dài sang môi trường từ xa mà không rời CLI. Đây là luồng Cloud, không cấp thêm quyền Gradle hay ADB cho máy cục bộ.</description>
+<content:encoded><![CDATA[<p>Bản mới cho phép mở và tiếp tục phiên Codex Cloud từ terminal, đồng thời chọn môi trường cho phiên mới. Hữu ích nếu muốn chuyển một tác vụ dài sang môi trường từ xa mà không rời CLI. Đây là luồng Cloud, không cấp thêm quyền Gradle hay ADB cho máy cục bộ.</p><p><a href="https://github.com/openai/codex/releases/tag/rust-v0.174.0">Nguồn chính thức</a></p>]]></content:encoded>
 </item>
 <item>
-<title>AI ngày 4/12/2026: Claude Code 2.1.336 và Gemini Omni 1.2 Flash</title>
-<link>https://boox-linq.github.io/daily-feeds/#ai</link>
-<guid isPermaLink="false">https://boox-linq.github.io/daily-feeds/#ai-2026-12-04</guid>
+<title>Claude Code 2.1.337 cài plugin trực tiếp từ địa chỉ Git</title>
+<link>https://github.com/anthropics/claude-code/releases/tag/v2.1.337</link>
+<guid isPermaLink="false">https://github.com/anthropics/claude-code/releases/tag/v2.1.337</guid>
+<pubDate>Sat, 05 Dec 2026 01:00:00 GMT</pubDate>
+<description>Bản mới cho phép cài plugin từ URL Git hoặc tên owner/repo ngay trong terminal. Desktop, Cloud và Remote Control cũng có tùy chọn chuyển một skill đang chạy xuống nền, trừ khi dùng nhà cung cấp bên thứ ba. Với plugin ngoài, nên kiểm tra repo và quyền yêu cầu trước khi cài.</description>
+<content:encoded><![CDATA[<p>Bản mới cho phép cài plugin từ URL Git hoặc tên owner/repo ngay trong terminal. Desktop, Cloud và Remote Control cũng có tùy chọn chuyển một skill đang chạy xuống nền, trừ khi dùng nhà cung cấp bên thứ ba. Với plugin ngoài, nên kiểm tra repo và quyền yêu cầu trước khi cài.</p><p><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.337">Nguồn chính thức</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Claude Code 2.1.336 sửa lỗi dừng lệnh Bash trên Windows</title>
+<link>https://github.com/anthropics/claude-code/releases/tag/v2.1.336</link>
+<guid isPermaLink="false">https://github.com/anthropics/claude-code/releases/tag/v2.1.336</guid>
 <pubDate>Fri, 04 Dec 2026 09:17:00 GMT</pubDate>
-<description>Claude Code 2.1.336 sửa lỗi trên Windows khiến script và tiến trình con vẫn chạy sau khi dừng lệnh Bash. Release notes: https://github.com/anthropics/claude-code/releases/tag/v2.1.336
-
-Từ ngày 3/12, Google định tuyến yêu cầu Gemini Omni 1.1 Flash sang 1.2 Flash. Bản 1.2 hỗ trợ tạo clip tối đa 15 giây và dùng tới 6 ảnh tham chiếu để cải thiện tính nhất quán. Changelog: https://aistudio.google.com/docs/changelog</description>
-<content:encoded><![CDATA[<p>Claude Code 2.1.336 sửa lỗi trên Windows khiến script và tiến trình con vẫn chạy sau khi dừng lệnh Bash. Release notes: <a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.336">https://github.com/anthropics/claude-code/releases/tag/v2.1.336</a></p><p>Từ ngày 3/12, Google định tuyến yêu cầu Gemini Omni 1.1 Flash sang 1.2 Flash. Bản 1.2 hỗ trợ tạo clip tối đa 15 giây và dùng tới 6 ảnh tham chiếu để cải thiện tính nhất quán. Changelog: <a href="https://aistudio.google.com/docs/changelog">https://aistudio.google.com/docs/changelog</a></p>]]></content:encoded>
+<description>Claude Code 2.1.336 sửa lỗi trên Windows khiến script và tiến trình con vẫn chạy sau khi dừng lệnh Bash.</description>
+<content:encoded><![CDATA[<p>Claude Code 2.1.336 sửa lỗi trên Windows khiến script và tiến trình con vẫn chạy sau khi dừng lệnh Bash.</p><p><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.336">Nguồn chính thức</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Gemini API chuyển yêu cầu Omni 1.1 Flash sang 1.2 Flash</title>
+<link>https://aistudio.google.com/docs/changelog#11-05-2026</link>
+<guid isPermaLink="false">https://aistudio.google.com/docs/changelog#11-05-2026</guid>
+<pubDate>Fri, 04 Dec 2026 09:17:00 GMT</pubDate>
+<description>Từ ngày 3/12, Google định tuyến yêu cầu Gemini Omni 1.1 Flash sang 1.2 Flash. Bản 1.2 hỗ trợ tạo clip tối đa 15 giây và dùng tới 6 ảnh tham chiếu để cải thiện tính nhất quán.</description>
+<content:encoded><![CDATA[<p>Từ ngày 3/12, Google định tuyến yêu cầu Gemini Omni 1.1 Flash sang 1.2 Flash. Bản 1.2 hỗ trợ tạo clip tối đa 15 giây và dùng tới 6 ảnh tham chiếu để cải thiện tính nhất quán.</p><p><a href="https://aistudio.google.com/docs/changelog#11-05-2026">Nguồn chính thức</a></p>]]></content:encoded>
 </item>
 </channel>
 </rss>
