@@ -6,7 +6,22 @@
 <description>Tin AI về lập trình, tạo video và kiếm tiền.</description>
 <language>vi</language>
 <atom:link href="https://boox-linq.github.io/daily-feeds/ai.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sat, 05 Dec 2026 01:00:00 GMT</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 01:00:00 GMT</lastBuildDate>
+<item>
+<title>AI ngày 6/12/2026: Google Flow, OpenCode và LocalAI</title>
+<link>https://boox-linq.github.io/daily-feeds/#ai</link>
+<guid isPermaLink="false">https://boox-linq.github.io/daily-feeds/#ai-2026-12-06</guid>
+<pubDate>Sun, 06 Dec 2026 01:00:00 GMT</pubDate>
+<description>Google Flow ngừng ba model tạo video. Google ghi mốc 5/12 cho việc ngừng Veo 3.1 Fast, Veo 3.1 Quality và Omni Flash 1.1 trong Flow, nhưng không công bố giờ chuyển đổi. Dùng Veo 3.1 Lite nếu chỉ cần clip 720p dài 4–8 giây; chọn Omni Flash 1.2 nếu cần chỉnh clip có sẵn hoặc tạo clip tối đa 15 giây với gói Google AI Plus, Pro hoặc Ultra.
+Nguồn: https://support.google.com/flow/answer/16352836
+
+OpenCode 2.4.5 tự nối lại MCP khi rớt kết nối. Công cụ MCP vẫn hiện khi máy chủ mất kết nối tạm thời và sẽ thử kết nối lại ở lần gọi tiếp theo. Phiên mới có thể dùng danh sách công cụ đã lưu, thay vì chờ máy chủ chậm. Hữu ích với phiên coding dài dựa vào MCP.
+Nguồn: https://github.com/anomalyco/opencode/releases/tag/v2.4.5
+
+LocalAI 5.2.0 cho tạo workflow nhiều bước trên máy tự host. Có thể kích hoạt workflow khi có file mới, truyền kết quả qua nhiều bước và chèn bước duyệt trước khi gửi. llama.cpp cũng có thể nạp lần lượt các expert của model MoE khi thiếu VRAM. Đáng thử cho việc phân loại tài liệu nội bộ mà không phải chuyển cả quy trình sang dịch vụ cloud.
+Nguồn: https://github.com/mudler/LocalAI/releases/tag/v5.2.0</description>
+<content:encoded><![CDATA[<h3>Google Flow ngừng ba model tạo video</h3><p>Google ghi mốc 5/12 cho việc ngừng Veo 3.1 Fast, Veo 3.1 Quality và Omni Flash 1.1 trong Flow, nhưng không công bố giờ chuyển đổi. Dùng Veo 3.1 Lite nếu chỉ cần clip 720p dài 4–8 giây; chọn Omni Flash 1.2 nếu cần chỉnh clip có sẵn hoặc tạo clip tối đa 15 giây với gói Google AI Plus, Pro hoặc Ultra. <a href="https://support.google.com/flow/answer/16352836">Nguồn chính thức</a></p><h3>OpenCode 2.4.5 tự nối lại MCP khi rớt kết nối</h3><p>Công cụ MCP vẫn hiện khi máy chủ mất kết nối tạm thời và sẽ thử kết nối lại ở lần gọi tiếp theo. Phiên mới có thể dùng danh sách công cụ đã lưu, thay vì chờ máy chủ chậm. Hữu ích với phiên coding dài dựa vào MCP. <a href="https://github.com/anomalyco/opencode/releases/tag/v2.4.5">Nguồn chính thức</a></p><h3>LocalAI 5.2.0 cho tạo workflow nhiều bước trên máy tự host</h3><p>Có thể kích hoạt workflow khi có file mới, truyền kết quả qua nhiều bước và chèn bước duyệt trước khi gửi. llama.cpp cũng có thể nạp lần lượt các expert của model MoE khi thiếu VRAM. Đáng thử cho việc phân loại tài liệu nội bộ mà không phải chuyển cả quy trình sang dịch vụ cloud. <a href="https://github.com/mudler/LocalAI/releases/tag/v5.2.0">Nguồn chính thức</a></p>]]></content:encoded>
+</item>
 <item>
 <title>AI ngày 5/12/2026: Codex CLI 0.174.0 và Claude Code 2.1.337</title>
 <link>https://boox-linq.github.io/daily-feeds/#ai</link>
