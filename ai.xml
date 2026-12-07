@@ -6,7 +6,27 @@
 <description>Tin AI về lập trình, tạo video và kiếm tiền.</description>
 <language>vi</language>
 <atom:link href="https://boox-linq.github.io/daily-feeds/ai.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sun, 06 Dec 2026 08:26:00 GMT</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 01:01:21 GMT</lastBuildDate>
+<item>
+<title>AutoClip Desktop 1.6.9 giúp xử lý video dài ít bị gián đoạn hơn</title>
+<link>https://github.com/zhouxiaoka/autoclip/releases/tag/v1.6.9</link>
+<guid isPermaLink="false">https://github.com/zhouxiaoka/autoclip/releases/tag/v1.6.9</guid>
+<pubDate>Sun, 06 Dec 2026 02:04:00 GMT</pubDate>
+<description>AutoClip tách bước chép lời bằng faster-whisper và xử lý khung hình sang tiến trình riêng, để lỗi ở một bước không kéo sập toàn bộ ứng dụng. Bản mới cũng có thể tự tiếp tục tác vụ bị gián đoạn. Hữu ích khi cắt podcast hoặc video dài thành nhiều clip ngắn.
+
+Bộ cài desktop chưa được ký; dự án cung cấp SHA-256 để đối chiếu.</description>
+<content:encoded><![CDATA[<p>AutoClip tách bước chép lời bằng faster-whisper và xử lý khung hình sang tiến trình riêng, để lỗi ở một bước không kéo sập toàn bộ ứng dụng. Bản mới cũng có thể tự tiếp tục tác vụ bị gián đoạn. Hữu ích khi cắt podcast hoặc video dài thành nhiều clip ngắn.</p><p>Bộ cài desktop chưa được ký; dự án cung cấp SHA-256 để đối chiếu.</p><p><a href="https://github.com/zhouxiaoka/autoclip/releases/tag/v1.6.9">Nguồn gốc</a></p>]]></content:encoded>
+</item>
+<item>
+<title>OpenAI và Anthropic đẩy sớm kế hoạch chuyển sang mật mã hậu lượng tử</title>
+<link>https://openai.com/index/joint-statement-recent-advances-cryptography/</link>
+<guid isPermaLink="false">https://openai.com/index/joint-statement-recent-advances-cryptography/</guid>
+<pubDate>Mon, 07 Dec 2026 01:00:00 GMT</pubDate>
+<description>Hai hãng cho biết các đợt thử nghiệm model chưa phát hành phát hiện điểm yếu trong một số phương pháp mật mã đang dùng. Họ dự định chuyển các hệ thống của mình sang chuẩn hậu lượng tử trong nửa đầu 2027, với hệ thống trọng yếu hoàn tất sớm hơn. Tuyên bố không nói có nguy cơ diện rộng ngay lập tức; với đội phát triển, việc hữu ích trước mắt là rà lại thư viện mã hóa và dịch vụ mình phụ thuộc.
+
+Tuyên bố chính thức ngày 5/12/2026.</description>
+<content:encoded><![CDATA[<p>Hai hãng cho biết các đợt thử nghiệm model chưa phát hành phát hiện điểm yếu trong một số phương pháp mật mã đang dùng. Họ dự định chuyển các hệ thống của mình sang chuẩn hậu lượng tử trong nửa đầu 2027, với hệ thống trọng yếu hoàn tất sớm hơn. Tuyên bố không nói có nguy cơ diện rộng ngay lập tức; với đội phát triển, việc hữu ích trước mắt là rà lại thư viện mã hóa và dịch vụ mình phụ thuộc.</p><p>Tuyên bố chính thức ngày 5/12/2026.</p><p><a href="https://openai.com/index/joint-statement-recent-advances-cryptography/">Nguồn gốc</a></p>]]></content:encoded>
+</item>
 <item>
 <title>Google Flow ngừng ba model tạo video</title>
 <link>https://support.google.com/flow/answer/16352836</link>
