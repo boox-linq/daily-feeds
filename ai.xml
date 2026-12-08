@@ -6,7 +6,23 @@
 <description>Tin AI về lập trình, tạo video và kiếm tiền.</description>
 <language>vi</language>
 <atom:link href="https://boox-linq.github.io/daily-feeds/ai.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 07 Dec 2026 07:35:04 GMT</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 01:02:35 GMT</lastBuildDate>
+<item>
+<title>GitHub Copilot CLI 1.0.122 giảm gián đoạn khi chạy agent nền</title>
+<link>https://github.com/github/copilot-cli/releases/tag/v1.0.122</link>
+<guid isPermaLink="false">https://github.com/github/copilot-cli/releases/tag/v1.0.122</guid>
+<pubDate>Mon, 07 Dec 2026 14:55:00 GMT</pubDate>
+<description>Bản ổn định không còn bắt prompt mới chờ lệnh shell hay yêu cầu cấp quyền của subagent chạy nền. Các MCP server cục bộ phù hợp có thể khai báo workspaceIndependent để công cụ sẵn sàng nhanh hơn khi đổi workspace. Hữu ích nếu bạn vừa chạy tác vụ dài vừa tiếp tục làm việc trong terminal.</description>
+<content:encoded><![CDATA[<p>Bản ổn định không còn bắt prompt mới chờ lệnh shell hay yêu cầu cấp quyền của subagent chạy nền. Các MCP server cục bộ phù hợp có thể khai báo workspaceIndependent để công cụ sẵn sàng nhanh hơn khi đổi workspace. Hữu ích nếu bạn vừa chạy tác vụ dài vừa tiếp tục làm việc trong terminal.</p><p><a href="https://github.com/github/copilot-cli/releases/tag/v1.0.122">Ghi chú phát hành</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Gemini CLI 0.72.1 giới hạn mỗi lượt tìm web ở 60 giây</title>
+<link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.1</link>
+<guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.1</guid>
+<pubDate>Mon, 07 Dec 2026 09:17:00 GMT</pubDate>
+<description>Bản vá ổn định giới hạn mỗi lần gọi google_web_search ở 60 giây, tính cả các lần thử lại. Nếu công cụ không phản hồi, nó trả lỗi timeout thay vì để cả phiên treo. Giới hạn này áp dụng cho tìm kiếm web, không phải thời lượng toàn bộ phiên.</description>
+<content:encoded><![CDATA[<p>Bản vá ổn định giới hạn mỗi lần gọi google_web_search ở 60 giây, tính cả các lần thử lại. Nếu công cụ không phản hồi, nó trả lỗi timeout thay vì để cả phiên treo. Giới hạn này áp dụng cho tìm kiếm web, không phải thời lượng toàn bộ phiên.</p><p><a href="https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.1">Ghi chú phát hành</a> · <a href="https://github.com/google-gemini/gemini-cli/pull/30415">Chi tiết bản vá</a></p>]]></content:encoded>
+</item>
 <item>
 <title>AutoClip Desktop 1.6.9 giúp xử lý video dài ít bị gián đoạn hơn</title>
 <link>https://github.com/zhouxiaoka/autoclip/releases/tag/v1.6.9</link>
