@@ -6,7 +6,23 @@
 <description>Tin AI về lập trình, tạo video và kiếm tiền.</description>
 <language>vi</language>
 <atom:link href="https://boox-linq.github.io/daily-feeds/ai.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 08 Dec 2026 01:02:35 GMT</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 01:04:59 GMT</lastBuildDate>
+<item>
+<title>Nano Banana 3 có mặt trong Flow, chỉnh ảnh theo từng lớp</title>
+<link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/</link>
+<guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/</guid>
+<pubDate>Tue, 08 Dec 2026 17:00:00 GMT</pubDate>
+<description>Google ra mắt Nano Banana 3, model ảnh cho phép tách nền, chủ thể và chữ thành các lớp có thể chỉnh riêng, đồng thời hỗ trợ PNG nền trong suốt. Flow bắt đầu triển khai model trên web và di động; trình chỉnh ảnh mới và bộ Flow Tools chỉ có trên web. Hữu ích để sửa một chi tiết trên ảnh tham chiếu hoặc storyboard mà không phải tạo lại cả khung hình. Đây là bản nâng cấp ảnh, không phải model tạo video mới.</description>
+<content:encoded><![CDATA[<p>Google ra mắt Nano Banana 3, model ảnh cho phép tách nền, chủ thể và chữ thành các lớp có thể chỉnh riêng, đồng thời hỗ trợ PNG nền trong suốt. Flow bắt đầu triển khai model trên web và di động; trình chỉnh ảnh mới và bộ Flow Tools chỉ có trên web. Hữu ích để sửa một chi tiết trên ảnh tham chiếu hoặc storyboard mà không phải tạo lại cả khung hình. Đây là bản nâng cấp ảnh, không phải model tạo video mới.</p><p><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/">Nguồn gốc</a> · <a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/">Cập nhật Google Flow</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Antigravity CLI 1.5.26 hỗ trợ HTTP MCP trong chế độ ACP mặc định</title>
+<link>https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.26</link>
+<guid isPermaLink="false">https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.26</guid>
+<pubDate>Tue, 08 Dec 2026 03:52:00 GMT</pubDate>
+<description>Google bổ sung HTTP MCP cho chế độ ACP mặc định, trước đây chỉ có ở chế độ mỗi phiên một tiến trình. Bản này cũng tải công cụ MCP do client cấu hình khi cần thay vì nhét toàn bộ mô tả công cụ vào prompt ngay lúc mở phiên. Hữu ích với trình soạn thảo nối nhiều MCP server: ít phải nạp phần mô tả chưa dùng.</description>
+<content:encoded><![CDATA[<p>Google bổ sung HTTP MCP cho chế độ ACP mặc định, trước đây chỉ có ở chế độ mỗi phiên một tiến trình. Bản này cũng tải công cụ MCP do client cấu hình khi cần thay vì nhét toàn bộ mô tả công cụ vào prompt ngay lúc mở phiên. Hữu ích với trình soạn thảo nối nhiều MCP server: ít phải nạp phần mô tả chưa dùng.</p><p><a href="https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.26">Nguồn gốc</a></p>]]></content:encoded>
+</item>
 <item>
 <title>GitHub Copilot CLI 1.0.122 giảm gián đoạn khi chạy agent nền</title>
 <link>https://github.com/github/copilot-cli/releases/tag/v1.0.122</link>
