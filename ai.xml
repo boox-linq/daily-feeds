@@ -6,7 +6,48 @@
 <description>Tin AI về lập trình, tạo video và kiếm tiền.</description>
 <language>vi</language>
 <atom:link href="https://boox-linq.github.io/daily-feeds/ai.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 09 Dec 2026 01:04:59 GMT</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 01:01:30 GMT</lastBuildDate>
+<item>
+<title>VN.AI thử trả phí bản quyền cho phong cách được dùng trong nội dung AI</title>
+<link>https://www.prnewswire.com/news-releases/vn-launches-payments-initiative-for-studios-whose-creative-styles-are-requested-by-users-inviting-them-to-set-the-terms-302962182.html</link>
+<guid isPermaLink="false">https://www.prnewswire.com/news-releases/vn-launches-payments-initiative-for-studios-whose-creative-styles-are-requested-by-users-inviting-them-to-set-the-terms-302962182.html</guid>
+<pubDate>Wed, 09 Dec 2026 15:12:00 GMT</pubDate>
+<description>VN.AI công bố chương trình trả phí khi người dùng yêu cầu tạo hình hoặc video theo phong cách nhận diện được. Công ty nói đã chủ động thực hiện các khoản thanh toán đầu tiên và mở đường cho nhà sáng tạo độc lập đăng ký tài sản gốc.
+
+Đây là thử nghiệm về cách chia tiền bản quyền, không phải kênh thu nhập đã được chứng minh. Các studio được nêu chưa ký thỏa thuận hay xác nhận ủng hộ chương trình, theo chính VN.AI.</description>
+<content:encoded><![CDATA[<p>VN.AI công bố chương trình trả phí khi người dùng yêu cầu tạo hình hoặc video theo phong cách nhận diện được. Công ty nói đã chủ động thực hiện các khoản thanh toán đầu tiên và mở đường cho nhà sáng tạo độc lập đăng ký tài sản gốc.</p><p>Đây là thử nghiệm về cách chia tiền bản quyền, không phải kênh thu nhập đã được chứng minh. Các studio được nêu chưa ký thỏa thuận hay xác nhận ủng hộ chương trình, theo chính VN.AI.</p><p><a href="https://www.prnewswire.com/news-releases/vn-launches-payments-initiative-for-studios-whose-creative-styles-are-requested-by-users-inviting-them-to-set-the-terms-302962182.html">Nguồn chính thức</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Google đưa Gemini agent vào Workspace, mở thử nghiệm minis</title>
+<link>https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent</link>
+<guid isPermaLink="false">https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent</guid>
+<pubDate>Wed, 09 Dec 2026 14:30:00 GMT</pubDate>
+<description>Google mở rộng Gemini agent cho doanh nghiệp và tích hợp vào Workspace. Ví dụ, agent có thể lấy thông tin từ Drive rồi soạn thư để bạn duyệt trong Gmail. Các agent chuyên trách gọi là minis đang ở bản thử nghiệm và sẽ được triển khai dần.
+
+Nhóm nhỏ có thể dùng minis để chuẩn bị báo cáo định kỳ hoặc theo dõi việc bàn giao mà không phải tự dựng hệ thống chạy tác vụ. Đây là tính năng cho doanh nghiệp, không phải cập nhật Gemini cá nhân.</description>
+<media:thumbnail url="https://storage.googleapis.com/gweb-cloudblog-publish/images/12_9_hero_slides_2.max-2500x2500.png"/>
+<content:encoded><![CDATA[<p><img src="https://storage.googleapis.com/gweb-cloudblog-publish/images/12_9_hero_slides_2.max-2500x2500.png" alt="Ảnh minh họa Gemini agent của Google Cloud"></p><p>Google mở rộng Gemini agent cho doanh nghiệp và tích hợp vào Workspace. Ví dụ, agent có thể lấy thông tin từ Drive rồi soạn thư để bạn duyệt trong Gmail. Các agent chuyên trách gọi là minis đang ở bản thử nghiệm và sẽ được triển khai dần.</p><p>Nhóm nhỏ có thể dùng minis để chuẩn bị báo cáo định kỳ hoặc theo dõi việc bàn giao mà không phải tự dựng hệ thống chạy tác vụ. Đây là tính năng cho doanh nghiệp, không phải cập nhật Gemini cá nhân.</p><p><a href="https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent">Nguồn chính thức</a></p>]]></content:encoded>
+</item>
+<item>
+<title>OpenCode 2.5.0 dùng chung kết nối MCP giữa các thư mục</title>
+<link>https://github.com/anomalyco/opencode/releases/tag/v2.5.0</link>
+<guid isPermaLink="false">https://github.com/anomalyco/opencode/releases/tag/v2.5.0</guid>
+<pubDate>Wed, 09 Dec 2026 05:18:00 GMT</pubDate>
+<description>OpenCode dùng chung một kết nối cho máy chủ MCP từ xa tương thích khi các thư mục có cùng cấu hình. Nếu mở nhiều repo cùng lúc, cách này giảm số kết nối dư thừa.
+
+Sau khi nâng cấp, kiểm tra lại danh sách cho phép plugin: plugin cài từ Git hoặc URL cần quy tắc khớp đúng nguồn, không còn khớp bằng mẫu tên chung.</description>
+<content:encoded><![CDATA[<p>OpenCode dùng chung một kết nối cho máy chủ MCP từ xa tương thích khi các thư mục có cùng cấu hình. Nếu mở nhiều repo cùng lúc, cách này giảm số kết nối dư thừa.</p><p>Sau khi nâng cấp, kiểm tra lại danh sách cho phép plugin: plugin cài từ Git hoặc URL cần quy tắc khớp đúng nguồn, không còn khớp bằng mẫu tên chung.</p><p><a href="https://github.com/anomalyco/opencode/releases/tag/v2.5.0">Nguồn chính thức</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Codex CLI 0.175.0 chạy tác vụ Cloud từ script</title>
+<link>https://github.com/openai/codex/releases/tag/rust-v0.175.0</link>
+<guid isPermaLink="false">https://github.com/openai/codex/releases/tag/rust-v0.175.0</guid>
+<pubDate>Wed, 09 Dec 2026 01:53:00 GMT</pubDate>
+<description>`codex exec --cloud` cho phép chạy tác vụ Cloud từ script, tiếp tục phiên Cloud đã có và nhận luồng kết quả JSON. Hữu ích nếu bạn muốn đưa tác vụ Codex vào một quy trình tự động rồi xử lý kết quả bằng script.
+
+Lệnh `/diff` nay hiện cả tệp chưa được theo dõi và thay đổi đã hoặc chưa stage trên toàn bộ worktree, kể cả khi gọi từ thư mục con.</description>
+<content:encoded><![CDATA[<p>`codex exec --cloud` cho phép chạy tác vụ Cloud từ script, tiếp tục phiên Cloud đã có và nhận luồng kết quả JSON. Hữu ích nếu bạn muốn đưa tác vụ Codex vào một quy trình tự động rồi xử lý kết quả bằng script.</p><p>Lệnh `/diff` nay hiện cả tệp chưa được theo dõi và thay đổi đã hoặc chưa stage trên toàn bộ worktree, kể cả khi gọi từ thư mục con.</p><p><a href="https://github.com/openai/codex/releases/tag/rust-v0.175.0">Nguồn chính thức</a></p>]]></content:encoded>
+</item>
 <item>
 <title>Nano Banana 3 có mặt trong Flow, chỉnh ảnh theo từng lớp</title>
 <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/</link>
