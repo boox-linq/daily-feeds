@@ -6,7 +6,45 @@
 <description>Tin AI về lập trình, tạo video và kiếm tiền.</description>
 <language>vi</language>
 <atom:link href="https://boox-linq.github.io/daily-feeds/ai.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Thu, 10 Dec 2026 01:01:30 GMT</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 01:03:56 GMT</lastBuildDate>
+<item>
+<title>GitHub Copilot thử nghiệm gộp nhiều lượt gọi công cụ</title>
+<link>https://github.blog/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/</link>
+<guid isPermaLink="false">https://github.blog/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/</guid>
+<description>GitHub mở bản thử nghiệm cho phép Copilot dùng một đoạn JavaScript ngắn để gọi nhiều công cụ, lặp qua kết quả và chỉ trả phần cần thiết cho model. Cách này có thể giảm số lượt trao đổi và lượng dữ liệu đưa vào ngữ cảnh cho tác vụ nhiều bước.
+
+Tính năng tắt mặc định; có trên CLI, ứng dụng Copilot, VS Code và SDK. Quyền công cụ và sandbox hiện có vẫn áp dụng.</description>
+<content:encoded><![CDATA[<p>GitHub mở bản thử nghiệm cho phép Copilot dùng một đoạn JavaScript ngắn để gọi nhiều công cụ, lặp qua kết quả và chỉ trả phần cần thiết cho model. Cách này có thể giảm số lượt trao đổi và lượng dữ liệu đưa vào ngữ cảnh cho tác vụ nhiều bước.</p><p>Tính năng tắt mặc định; có trên CLI, ứng dụng Copilot, VS Code và SDK. Quyền công cụ và sandbox hiện có vẫn áp dụng.</p><p><a href="https://github.blog/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/">Nguồn chính thức</a></p>]]></content:encoded>
+</item>
+<item>
+<title>LANDR mở chương trình cấp phép nhạc cho AI ngoài hệ thống phân phối của mình</title>
+<link>https://rss.globenewswire.com/news-release/2026/12/10/3419407/0/en/landr-opens-its-fair-trade-ai-program-to-artists-across-all-distributors-offering-10-advances-per-eligible-track.html</link>
+<guid isPermaLink="false">https://rss.globenewswire.com/news-release/2026/12/10/3419407/0/en/landr-opens-its-fair-trade-ai-program-to-artists-across-all-distributors-offering-10-advances-per-eligible-track.html</guid>
+<pubDate>Thu, 10 Dec 2026 16:03:00 GMT</pubDate>
+<description>Nghệ sĩ độc lập có thể nộp nhạc đã phát hành để LANDR xem xét cấp phép huấn luyện AI, không cần đổi nhà phân phối. LANDR công bố khoản ứng trước 10 USD mỗi bản đủ điều kiện, được khấu trừ vào doanh thu cấp phép sau này.
+
+Nghệ sĩ phải sở hữu và kiểm soát toàn bộ quyền đối với cả bản thu lẫn tác phẩm. Việc nộp không bảo đảm được duyệt hay nhận tiền; nếu nhận ứng trước, bản nhạc phải ở lại chương trình đến khi bù đủ khoản ứng hoặc tối đa 24 tháng, tùy mốc nào đến trước.</description>
+<content:encoded><![CDATA[<p>Nghệ sĩ độc lập có thể nộp nhạc đã phát hành để LANDR xem xét cấp phép huấn luyện AI, không cần đổi nhà phân phối. LANDR công bố khoản ứng trước 10 USD mỗi bản đủ điều kiện, được khấu trừ vào doanh thu cấp phép sau này.</p><p>Nghệ sĩ phải sở hữu và kiểm soát toàn bộ quyền đối với cả bản thu lẫn tác phẩm. Việc nộp không bảo đảm được duyệt hay nhận tiền; nếu nhận ứng trước, bản nhạc phải ở lại chương trình đến khi bù đủ khoản ứng hoặc tối đa 24 tháng, tùy mốc nào đến trước.</p><p><a href="https://rss.globenewswire.com/news-release/2026/12/10/3419407/0/en/landr-opens-its-fair-trade-ai-program-to-artists-across-all-distributors-offering-10-advances-per-eligible-track.html">Nguồn chính thức</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Báo cáo Magnific: dân làm phim dùng video có sẵn làm đầu vào AI nhiều hơn</title>
+<link>https://www.prnewswire.com/news-releases/magnific-releases-inaugural-hollywood-and-ai-in-2026-report-revealing-how-film-professionals-are-driving-the-next-wave-of-ai-video-creation-302963260.html</link>
+<guid isPermaLink="false">https://www.prnewswire.com/news-releases/magnific-releases-inaugural-hollywood-and-ai-in-2026-report-revealing-how-film-professionals-are-driving-the-next-wave-of-ai-video-creation-302963260.html</guid>
+<pubDate>Thu, 10 Dec 2026 14:30:00 GMT</pubDate>
+<description>Magnific báo cáo rằng 23% nhóm làm phim trên nền tảng bắt đầu từ video có sẵn khi tạo nội dung mới, so với 11% ở nhóm chuyên môn khác. Đây là dữ liệu trên nền tảng Magnific, không đại diện cho toàn ngành.
+
+Với clip giới thiệu sản phẩm, một thử nghiệm hợp lý là dựng bằng footage thật trước rồi dùng AI sửa hoặc mở rộng một cảnh cụ thể, thay vì tạo lại mọi thứ từ prompt. Báo cáo không đo việc cách này có làm clip tốt hơn hay rẻ hơn.</description>
+<content:encoded><![CDATA[<p>Magnific báo cáo rằng 23% nhóm làm phim trên nền tảng bắt đầu từ video có sẵn khi tạo nội dung mới, so với 11% ở nhóm chuyên môn khác. Đây là dữ liệu trên nền tảng Magnific, không đại diện cho toàn ngành.</p><p>Với clip giới thiệu sản phẩm, một thử nghiệm hợp lý là dựng bằng footage thật trước rồi dùng AI sửa hoặc mở rộng một cảnh cụ thể, thay vì tạo lại mọi thứ từ prompt. Báo cáo không đo việc cách này có làm clip tốt hơn hay rẻ hơn.</p><p><a href="https://www.prnewswire.com/news-releases/magnific-releases-inaugural-hollywood-and-ai-in-2026-report-revealing-how-film-professionals-are-driving-the-next-wave-of-ai-video-creation-302963260.html">Nguồn chính thức</a></p>]]></content:encoded>
+</item>
+<item>
+<title>TranscribePsy2 đưa nhận dạng giọng nói offline 25 ngôn ngữ lên điện thoại</title>
+<link>https://huggingface.co/blog/qvac/transcribepsy2</link>
+<guid isPermaLink="false">https://huggingface.co/blog/qvac/transcribepsy2</guid>
+<description>Tether AI Research phát hành TranscribePsy2 với trọng số mở. Bản GGUF nhỏ nhất của model 0.6B khoảng 411 MiB, hỗ trợ 25 ngôn ngữ châu Âu; bản gọn khoảng 180 MiB hỗ trợ tám ngôn ngữ.
+
+Có thể thử cho phụ đề hoặc ghi âm tiếng Anh xử lý trên thiết bị mà không tải audio lên máy chủ. Danh sách hỗ trợ không có tiếng Việt, nên không phù hợp cho phụ đề tiếng Việt.</description>
+<content:encoded><![CDATA[<p>Tether AI Research phát hành TranscribePsy2 với trọng số mở. Bản GGUF nhỏ nhất của model 0.6B khoảng 411 MiB, hỗ trợ 25 ngôn ngữ châu Âu; bản gọn khoảng 180 MiB hỗ trợ tám ngôn ngữ.</p><p>Có thể thử cho phụ đề hoặc ghi âm tiếng Anh xử lý trên thiết bị mà không tải audio lên máy chủ. Danh sách hỗ trợ không có tiếng Việt, nên không phù hợp cho phụ đề tiếng Việt.</p><p><a href="https://huggingface.co/blog/qvac/transcribepsy2">Nguồn chính thức</a></p>]]></content:encoded>
+</item>
 <item>
 <title>VN.AI thử trả phí bản quyền cho phong cách được dùng trong nội dung AI</title>
 <link>https://www.prnewswire.com/news-releases/vn-launches-payments-initiative-for-studios-whose-creative-styles-are-requested-by-users-inviting-them-to-set-the-terms-302962182.html</link>
