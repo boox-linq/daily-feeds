@@ -6,7 +6,27 @@
 <description>Tin AI về lập trình, tạo video và kiếm tiền.</description>
 <language>vi</language>
 <atom:link href="https://boox-linq.github.io/daily-feeds/ai.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Fri, 11 Dec 2026 01:03:56 GMT</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 01:02:25 GMT</lastBuildDate>
+<item>
+<title>GPT-6.3 Astra có chế độ chạy dài và hiểu trực tiếp video, âm thanh</title>
+<link>https://openai.com/index/introducing-gpt-6-3-astra/</link>
+<guid isPermaLink="false">https://openai.com/index/introducing-gpt-6-3-astra/</guid>
+<description>OpenAI triển khai GPT-6.3 Astra trên ChatGPT, Codex và API. Persistent mode trong Codex và Responses API cho tác vụ nhiều bước thêm thời gian xử lý. Model cũng đọc trực tiếp video và âm thanh; có thể dùng để phân tích đoạn quay lỗi hoặc góp ý nhịp dựng, không phải để tạo video.
+
+Giá API không đổi so với GPT-6.2 Astra: 8 USD đầu vào, 0,40 USD đầu vào cache và 40 USD đầu ra trên một triệu token.</description>
+<content:encoded><![CDATA[<p>OpenAI triển khai GPT-6.3 Astra trên ChatGPT, Codex và API. Persistent mode trong Codex và Responses API cho tác vụ nhiều bước thêm thời gian xử lý. Model cũng đọc trực tiếp video và âm thanh; có thể dùng để phân tích đoạn quay lỗi hoặc góp ý nhịp dựng, không phải để tạo video.</p><p>Giá API không đổi so với GPT-6.2 Astra: 8 USD đầu vào, 0,40 USD đầu vào cache và 40 USD đầu ra trên một triệu token.</p><p><img src="https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/b6781a03-8322-4fd7-a9bd-4f91a7b61674.d393599c.webp" alt="Minh họa từ bài giới thiệu GPT-6.3 Astra"></p><p><a href="https://openai.com/index/introducing-gpt-6-3-astra/">Nguồn chính thức</a></p>]]></content:encoded>
+<media:thumbnail url="https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/b6781a03-8322-4fd7-a9bd-4f91a7b61674.d393599c.webp"/>
+</item>
+<item>
+<title>Claude Code 2.1.345 tiếp tục workflow mà không chạy lại agent đã xong</title>
+<link>https://github.com/anthropics/claude-code/releases/tag/v2.1.345</link>
+<guid isPermaLink="false">https://github.com/anthropics/claude-code/releases/tag/v2.1.345</guid>
+<pubDate>Thu, 10 Dec 2026 22:04:00 GMT</pubDate>
+<description>Trong /workflows, nhấn p để tiếp tục một workflow bị dừng hoặc lỗi. Những agent đã hoàn thành không phải chạy lại. Hữu ích cho các lượt audit nhiều bước, khi một agent vướng lỗi nhưng các bước khác đã có kết quả.
+
+Bản này cũng sửa tình trạng MCP bị bỏ qua tới 15 phút sau khi sửa cấu hình và tình trạng lượt gọi MCP cục bộ lâu bị timeout sau khi máy thức dậy.</description>
+<content:encoded><![CDATA[<p>Trong /workflows, nhấn p để tiếp tục một workflow bị dừng hoặc lỗi. Những agent đã hoàn thành không phải chạy lại. Hữu ích cho các lượt audit nhiều bước, khi một agent vướng lỗi nhưng các bước khác đã có kết quả.</p><p>Bản này cũng sửa tình trạng MCP bị bỏ qua tới 15 phút sau khi sửa cấu hình và tình trạng lượt gọi MCP cục bộ lâu bị timeout sau khi máy thức dậy.</p><p><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.345">Nguồn chính thức</a></p>]]></content:encoded>
+</item>
 <item>
 <title>GitHub Copilot thử nghiệm gộp nhiều lượt gọi công cụ</title>
 <link>https://github.blog/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/</link>
