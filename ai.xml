@@ -6,7 +6,44 @@
 <description>Tin AI về lập trình, tạo video và kiếm tiền.</description>
 <language>vi</language>
 <atom:link href="https://boox-linq.github.io/daily-feeds/ai.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sat, 12 Dec 2026 01:02:25 GMT</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 01:02:43 GMT</lastBuildDate>
+<item>
+<title>Codex CLI 0.177.3 đặt GPT-6.3 Astra làm mặc định</title>
+<link>https://github.com/openai/codex/releases/tag/rust-v0.177.3</link>
+<guid isPermaLink="false">https://github.com/openai/codex/releases/tag/rust-v0.177.3</guid>
+<pubDate>Fri, 11 Dec 2026 23:26:00 GMT</pubDate>
+<description>Danh mục model đi kèm Codex CLI 0.177.3 chọn GPT-6.3 Astra làm mặc định, đồng thời hỗ trợ Astra qua Amazon Bedrock và Google Vertex AI. Nếu dùng một trong hai nhà cung cấp này, đừng kỳ vọng có Persistent mode; Fast mode cũng không có trên Vertex AI.</description>
+<content:encoded><![CDATA[<p>Danh mục model đi kèm Codex CLI 0.177.3 chọn GPT-6.3 Astra làm mặc định, đồng thời hỗ trợ Astra qua Amazon Bedrock và Google Vertex AI. Nếu dùng một trong hai nhà cung cấp này, đừng kỳ vọng có Persistent mode; Fast mode cũng không có trên Vertex AI.</p><p><a href="https://github.com/openai/codex/releases/tag/rust-v0.177.3">Nguồn chính thức</a></p>]]></content:encoded>
+</item>
+<item>
+<title>GitHub Copilot mở quyền chọn GPT-6.3 Astra</title>
+<link>https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/</link>
+<guid isPermaLink="false">https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/</guid>
+<description>GitHub bắt đầu triển khai GPT-6.3 Astra trong Copilot cho các gói Pro+, Max, Business và Enterprise. Bạn có thể chọn model trong VS Code, CLI và các ứng dụng được hỗ trợ khi đến lượt triển khai. Copilot tính theo mức giá niêm yết của nhà cung cấp dưới cơ chế tính phí theo mức dùng; tổ chức có thể quản lý quyền qua chính sách model.</description>
+<content:encoded><![CDATA[<p>GitHub bắt đầu triển khai GPT-6.3 Astra trong Copilot cho các gói Pro+, Max, Business và Enterprise. Bạn có thể chọn model trong VS Code, CLI và các ứng dụng được hỗ trợ khi đến lượt triển khai. Copilot tính theo mức giá niêm yết của nhà cung cấp dưới cơ chế tính phí theo mức dùng; tổ chức có thể quản lý quyền qua chính sách model.</p><p><a href="https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/">Nguồn chính thức</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Claude Code 2.1.346 cảnh báo khi gỡ plugin còn sót dữ liệu</title>
+<link>https://github.com/anthropics/claude-code/releases/tag/v2.1.346</link>
+<guid isPermaLink="false">https://github.com/anthropics/claude-code/releases/tag/v2.1.346</guid>
+<pubDate>Fri, 11 Dec 2026 19:54:00 GMT</pubDate>
+<description>Khi gỡ plugin từ terminal hoặc /plugin, Claude Code nay cảnh báo nếu tùy chọn đã lưu hoặc thông tin xác thực có thể chưa bị xóa, kèm hướng xử lý. Đáng chú ý nếu bạn hay thử plugin rồi gỡ: gỡ plugin không đồng nghĩa dữ liệu của nó đã được dọn sạch.</description>
+<content:encoded><![CDATA[<p>Khi gỡ plugin từ terminal hoặc /plugin, Claude Code nay cảnh báo nếu tùy chọn đã lưu hoặc thông tin xác thực có thể chưa bị xóa, kèm hướng xử lý. Đáng chú ý nếu bạn hay thử plugin rồi gỡ: gỡ plugin không đồng nghĩa dữ liệu của nó đã được dọn sạch.</p><p><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.346">Nguồn chính thức</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Thinking Machines mở trọng số của Inkling 2 Mini Base</title>
+<link>https://thinkingmachines.ai/news/inkling-2-mini-base/</link>
+<guid isPermaLink="false">https://thinkingmachines.ai/news/inkling-2-mini-base/</guid>
+<description>Thinking Machines phát hành checkpoint nền Inkling 2 Mini Base theo Apache 2.0: 26,4 tỷ tham số, 5,4 tỷ hoạt động, nhận văn bản và ảnh. Bản này dành cho nghiên cứu hoặc fine-tune, chẳng hạn thử cá tính riêng cho nhân vật; chưa qua hậu huấn luyện, không phải chatbot sẵn sàng triển khai.</description>
+<content:encoded><![CDATA[<p>Thinking Machines phát hành checkpoint nền Inkling 2 Mini Base theo Apache 2.0: 26,4 tỷ tham số, 5,4 tỷ hoạt động, nhận văn bản và ảnh. Bản này dành cho nghiên cứu hoặc fine-tune, chẳng hạn thử cá tính riêng cho nhân vật; chưa qua hậu huấn luyện, không phải chatbot sẵn sàng triển khai.</p><p><a href="https://thinkingmachines.ai/news/inkling-2-mini-base/">Nguồn chính thức</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Cloudflare Clef 2 phân loại văn bản và tối đa 32 ảnh mỗi lượt</title>
+<link>https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/</link>
+<guid isPermaLink="false">https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/</guid>
+<description>Clef 2 trên Workers AI trả kết quả có cấu trúc cho bài toán phân loại, chọn phương án hoặc chấm điểm. Giới hạn tăng từ 4 lên 32 ảnh mỗi lượt, hữu ích khi cần sàng lọc một lô ảnh trước khi đưa mẫu khó sang model lớn. Giá giữ ở 0,24 USD mỗi triệu token đầu vào; đầu ra không tính phí.</description>
+<content:encoded><![CDATA[<p>Clef 2 trên Workers AI trả kết quả có cấu trúc cho bài toán phân loại, chọn phương án hoặc chấm điểm. Giới hạn tăng từ 4 lên 32 ảnh mỗi lượt, hữu ích khi cần sàng lọc một lô ảnh trước khi đưa mẫu khó sang model lớn. Giá giữ ở 0,24 USD mỗi triệu token đầu vào; đầu ra không tính phí.</p><p><a href="https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/">Nguồn chính thức</a></p>]]></content:encoded>
+</item>
 <item>
 <title>GPT-6.3 Astra có chế độ chạy dài và hiểu trực tiếp video, âm thanh</title>
 <link>https://openai.com/index/introducing-gpt-6-3-astra/</link>
