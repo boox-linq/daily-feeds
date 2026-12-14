@@ -6,7 +6,32 @@
 <description>Tin AI về lập trình, tạo video và kiếm tiền.</description>
 <language>vi</language>
 <atom:link href="https://boox-linq.github.io/daily-feeds/ai.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sun, 13 Dec 2026 01:02:43 GMT</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 01:01:33 GMT</lastBuildDate>
+<item>
+<title>MiniMax M Plan thêm DeepSeek V4.1 Flash</title>
+<link>https://x.com/Ronny_MiniMax/status/2132028673817751833</link>
+<guid isPermaLink="false">https://x.com/Ronny_MiniMax/status/2132028673817751833</guid>
+<pubDate>Sun, 13 Dec 2026 08:23:41 GMT</pubDate>
+<description>MiniMax bổ sung DeepSeek V4.1 Flash do hãng tự vận hành vào M Plan. Bạn có thể dùng M4 để lập kế hoạch và giao việc dễ tách như tra cứu, viết code hoặc chạy test cho Flash. Nhóm MiniMax báo chi phí token giảm khoảng 72% trên bộ tác vụ thường gặp của họ so với chỉ dùng M4; đây không phải mức tiết kiệm bảo đảm.</description>
+<content:encoded><![CDATA[<p><img src="https://pbs.twimg.com/media/HZZ8ueQa4AA-gAw.jpg" alt="MiniMax M Plan thêm DeepSeek V4.1 Flash" /></p><p>MiniMax bổ sung DeepSeek V4.1 Flash do hãng tự vận hành vào M Plan. Bạn có thể dùng M4 để lập kế hoạch và giao việc dễ tách như tra cứu, viết code hoặc chạy test cho Flash. Nhóm MiniMax báo chi phí token giảm khoảng 72% trên bộ tác vụ thường gặp của họ so với chỉ dùng M4; đây không phải mức tiết kiệm bảo đảm.</p><p><a href="https://x.com/Ronny_MiniMax/status/2132028673817751833">Nguồn chính thức</a> · <a href="https://www.minimax.io/m-plan">Xem thêm</a></p>]]></content:encoded>
+<media:thumbnail url="https://pbs.twimg.com/media/HZZ8ueQa4AA-gAw.jpg"/>
+</item>
+<item>
+<title>Qwen Code 0.30.0 cho tắt riêng từng hook</title>
+<link>https://github.com/QwenLM/qwen-code/releases/tag/v0.30.0</link>
+<guid isPermaLink="false">https://github.com/QwenLM/qwen-code/releases/tag/v0.30.0</guid>
+<pubDate>Sun, 13 Dec 2026 18:52:00 GMT</pubDate>
+<description>Qwen Code 0.30.0 lưu thiết lập bật/tắt theo từng hook, thay vì phải vô hiệu hóa cả nhóm. Web Shell cũng hiển thị trạng thái pull request ngay trong cuộc trò chuyện. Hai thay đổi tiện khi cần cô lập một hook đang lỗi hoặc theo dõi PR mà không phải chuyển tab.</description>
+<content:encoded><![CDATA[<p>Qwen Code 0.30.0 lưu thiết lập bật/tắt theo từng hook, thay vì phải vô hiệu hóa cả nhóm. Web Shell cũng hiển thị trạng thái pull request ngay trong cuộc trò chuyện. Hai thay đổi tiện khi cần cô lập một hook đang lỗi hoặc theo dõi PR mà không phải chuyển tab.</p><p><a href="https://github.com/QwenLM/qwen-code/releases/tag/v0.30.0">Nguồn chính thức</a></p>]]></content:encoded>
+</item>
+<item>
+<title>T3 Code Nightly cho nhắn Claude khi lệnh dài vẫn chạy</title>
+<link>https://github.com/pingdotgg/t3code/releases/tag/v0.1.17-nightly.20261213.6171</link>
+<guid isPermaLink="false">https://github.com/pingdotgg/t3code/releases/tag/v0.1.17-nightly.20261213.6171</guid>
+<pubDate>Sun, 13 Dec 2026 18:27:00 GMT</pubDate>
+<description>Bản thử nghiệm của T3 Code cho gửi chỉ dẫn bổ sung tới Claude trong khi lệnh dài vẫn chạy, thay vì phải chờ lệnh xong. Bản này còn làm mới phiên đăng nhập MCP trước khi hết hạn. Hữu ích nếu bạn cần chỉnh hướng trong một phiên dài; đây là bản Nightly, không phải cập nhật ổn định của Claude Code.</description>
+<content:encoded><![CDATA[<p>Bản thử nghiệm của T3 Code cho gửi chỉ dẫn bổ sung tới Claude trong khi lệnh dài vẫn chạy, thay vì phải chờ lệnh xong. Bản này còn làm mới phiên đăng nhập MCP trước khi hết hạn. Hữu ích nếu bạn cần chỉnh hướng trong một phiên dài; đây là bản Nightly, không phải cập nhật ổn định của Claude Code.</p><p><a href="https://github.com/pingdotgg/t3code/releases/tag/v0.1.17-nightly.20261213.6171">Nguồn chính thức</a></p>]]></content:encoded>
+</item>
 <item>
 <title>Codex CLI 0.177.3 đặt GPT-6.3 Astra làm mặc định</title>
 <link>https://github.com/openai/codex/releases/tag/rust-v0.177.3</link>
