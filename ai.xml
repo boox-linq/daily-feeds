@@ -6,7 +6,32 @@
 <description>Tin AI về lập trình, tạo video và kiếm tiền.</description>
 <language>vi</language>
 <atom:link href="https://boox-linq.github.io/daily-feeds/ai.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 14 Dec 2026 01:01:33 GMT</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 01:16:56 GMT</lastBuildDate>
+<item>
+<title>Claude Code 2.1.347 cho thử quy tắc review trên PR cũ</title>
+<link>https://github.com/anthropics/claude-code/releases/tag/v2.1.347</link>
+<guid isPermaLink="false">https://github.com/anthropics/claude-code/releases/tag/v2.1.347</guid>
+<pubDate>Mon, 14 Dec 2026 19:55:00 GMT</pubDate>
+<description>Lệnh /eval-builder (beta cho gói Claude trả phí) chạy thử /code-review trên pull request cũ để xem chỉnh sửa REVIEW.md có cải thiện nhận xét không. Bản này cũng sửa lỗi danh sách công cụ MCP qua HTTP bị thiếu hoặc lỗi thời cả phiên khi lần tải đầu không đầy đủ.</description>
+<content:encoded><![CDATA[<p>Lệnh /eval-builder (beta cho gói Claude trả phí) chạy thử /code-review trên pull request cũ để xem chỉnh sửa REVIEW.md có cải thiện nhận xét không. Bản này cũng sửa lỗi danh sách công cụ MCP qua HTTP bị thiếu hoặc lỗi thời cả phiên khi lần tải đầu không đầy đủ.</p><p><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.347">Nguồn chính thức</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Kling 4.5 Preview mở cho thuê bao, tạo clip tới 45 giây</title>
+<link>https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access</link>
+<guid isPermaLink="false">https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access</guid>
+<pubDate>Mon, 14 Dec 2026 10:51:00 GMT</pubDate>
+<description>Kling 4.5 Preview tạo video có âm thanh dài tới 45 giây trong một lượt. Bạn có thể thử bố cục và chuyển động bằng bản nháp 480p rồi chỉ kết xuất 1080p cho cảnh đã chọn. Đây là bản xem trước cho người đăng ký; quyền API trực tiếp của Kling mở có chọn lọc.</description>
+<content:encoded><![CDATA[<p><img src="https://static-44.klingai-cdn-aws.com/kling-blog/file/c9b0714088d7dcb8b5c2d0881f403940d8d250b4752b3e1d4b0c0446d6138850.png?x-oss-process=image%2Fresize%2Cw_1200%2Fformat%2Cwebp" alt="Kling 4.5 Preview mở cho thuê bao, tạo clip tới 45 giây"/></p><p>Kling 4.5 Preview tạo video có âm thanh dài tới 45 giây trong một lượt. Bạn có thể thử bố cục và chuyển động bằng bản nháp 480p rồi chỉ kết xuất 1080p cho cảnh đã chọn. Đây là bản xem trước cho người đăng ký; quyền API trực tiếp của Kling mở có chọn lọc.</p><p><a href="https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access">Nguồn chính thức</a> · <a href="https://docs.dev.runwayml.com/changelog/#kling-45-on-runway-dev">Xem thêm</a></p>]]></content:encoded>
+<media:thumbnail url="https://static-44.klingai-cdn-aws.com/kling-blog/file/c9b0714088d7dcb8b5c2d0881f403940d8d250b4752b3e1d4b0c0446d6138850.png?x-oss-process=image%2Fresize%2Cw_1200%2Fformat%2Cwebp"/>
+</item>
+<item>
+<title>HypeReels ra mắt, công bố chia 100% doanh thu ròng cho nhà sáng tạo tham gia sớm</title>
+<link>https://www.prnewswire.com/news-releases/supercent-takes-its-hit-making-formula-beyond-gaming-launching-hypereels-to-win-the-global-microdrama-market-302966092.html</link>
+<guid isPermaLink="false">https://www.prnewswire.com/news-releases/supercent-takes-its-hit-making-formula-beyond-gaming-launching-hypereels-to-win-the-global-microdrama-market-302966092.html</guid>
+<pubDate>Mon, 14 Dec 2026 13:00:00 GMT</pubDate>
+<description>Supercent mở HypeReels để phát hành phim ngắn AI cho khán giả nói tiếng Anh. Hãng công bố nhà sáng tạo tham gia sớm nhận 100% số tiền còn lại sau phí chợ ứng dụng và chi phí vận hành; đây là chính sách chia doanh thu, không phải mức thu nhập đã được chứng minh. Công cụ sản xuất HypeStudio vẫn đang thử nghiệm kín.</description>
+<content:encoded><![CDATA[<p>Supercent mở HypeReels để phát hành phim ngắn AI cho khán giả nói tiếng Anh. Hãng công bố nhà sáng tạo tham gia sớm nhận 100% số tiền còn lại sau phí chợ ứng dụng và chi phí vận hành; đây là chính sách chia doanh thu, không phải mức thu nhập đã được chứng minh. Công cụ sản xuất HypeStudio vẫn đang thử nghiệm kín.</p><p><a href="https://www.prnewswire.com/news-releases/supercent-takes-its-hit-making-formula-beyond-gaming-launching-hypereels-to-win-the-global-microdrama-market-302966092.html">Nguồn chính thức</a> · <a href="https://hypereels.tv">Xem thêm</a></p>]]></content:encoded>
+</item>
 <item>
 <title>MiniMax M Plan thêm DeepSeek V4.1 Flash</title>
 <link>https://x.com/Ronny_MiniMax/status/2132028673817751833</link>
