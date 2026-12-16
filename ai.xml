@@ -6,7 +6,41 @@
 <description>Tin AI về lập trình, tạo video và kiếm tiền.</description>
 <language>vi</language>
 <atom:link href="https://boox-linq.github.io/daily-feeds/ai.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 15 Dec 2026 01:16:56 GMT</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 01:01:34 GMT</lastBuildDate>
+<item>
+<title>Codex CLI 0.178.0 cho chỉnh hướng tác vụ Persistent giữa chừng</title>
+<link>https://github.com/openai/codex/releases/tag/rust-v0.178.0</link>
+<guid isPermaLink="false">https://github.com/openai/codex/releases/tag/rust-v0.178.0</guid>
+<pubDate>Tue, 15 Dec 2026 22:13:00 GMT</pubDate>
+<description>Trong phiên hỗ trợ, dùng /goal để giao mục tiêu, /persistent để bật/tắt chế độ chạy dài, và Tab để bổ sung chỉ đạo mà không cần đợi lượt hiện tại kết thúc. Bản này cũng mở thử nghiệm /agents để vào chat Cloud trên Windows. Hữu ích khi cần chỉnh phạm vi một tác vụ dài mà không khởi động lại.</description>
+<content:encoded><![CDATA[<p>Trong phiên hỗ trợ, dùng /goal để giao mục tiêu, /persistent để bật/tắt chế độ chạy dài, và Tab để bổ sung chỉ đạo mà không cần đợi lượt hiện tại kết thúc. Bản này cũng mở thử nghiệm /agents để vào chat Cloud trên Windows. Hữu ích khi cần chỉnh phạm vi một tác vụ dài mà không khởi động lại.</p><p><a href="https://github.com/openai/codex/releases/tag/rust-v0.178.0">Nguồn chính thức</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Claude Code 2.1.348 sửa lỗi mất công cụ MCP sau khi rớt mạng</title>
+<link>https://github.com/anthropics/claude-code/releases/tag/v2.1.348</link>
+<guid isPermaLink="false">https://github.com/anthropics/claude-code/releases/tag/v2.1.348</guid>
+<pubDate>Tue, 15 Dec 2026 20:07:00 GMT</pubDate>
+<description>Bản này sửa lỗi một số máy chủ MCP qua HTTP bị mất danh sách công cụ sau khi mạng gián đoạn ngắn và lỗi Claude chờ vô hạn khi được yêu cầu đợi subagent chạy nền. Hook UserPromptSubmit cũng nhận thông tin ảnh và tài liệu đính kèm, hữu ích cho quy trình gửi ảnh lỗi hoặc ảnh UI.</description>
+<content:encoded><![CDATA[<p>Bản này sửa lỗi một số máy chủ MCP qua HTTP bị mất danh sách công cụ sau khi mạng gián đoạn ngắn và lỗi Claude chờ vô hạn khi được yêu cầu đợi subagent chạy nền. Hook UserPromptSubmit cũng nhận thông tin ảnh và tài liệu đính kèm, hữu ích cho quy trình gửi ảnh lỗi hoặc ảnh UI.</p><p><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.348">Nguồn chính thức</a></p>]]></content:encoded>
+</item>
+<item>
+<title>MVLAND Cinema Mode dựng MV theo cả bài hát và cho sửa từng cảnh</title>
+<link>https://www.globenewswire.com/news-release/2026/12/15/3421290/0/en/mvland-launches-cinema-mode-turning-written-stories-into-full-length-ai-music-videos.html</link>
+<guid isPermaLink="false">https://www.globenewswire.com/news-release/2026/12/15/3421290/0/en/mvland-launches-cinema-mode-turning-written-stories-into-full-length-ai-music-videos.html</guid>
+<pubDate>Tue, 15 Dec 2026 05:02:00 GMT</pubDate>
+<description>Meitu ra mắt chế độ tạo MV từ bài hát và mô tả câu chuyện. Công cụ đề xuất kịch bản theo nhịp nhạc; bạn có thể sửa hoặc tạo lại riêng một cảnh. Điểm đáng thử là quy trình chỉnh từng cảnh mà không phải dựng lại toàn bộ MV.</description>
+<content:encoded><![CDATA[<p><img src="https://ml.globenewswire.com/Resource/Download/0631d06c-c2f6-4707-b257-3aabdc2244b3/meitu.jpg" alt="MVLAND Cinema Mode dựng MV theo cả bài hát và cho sửa từng cảnh"></p><p>Meitu ra mắt chế độ tạo MV từ bài hát và mô tả câu chuyện. Công cụ đề xuất kịch bản theo nhịp nhạc; bạn có thể sửa hoặc tạo lại riêng một cảnh. Điểm đáng thử là quy trình chỉnh từng cảnh mà không phải dựng lại toàn bộ MV.</p><p><a href="https://www.globenewswire.com/news-release/2026/12/15/3421290/0/en/mvland-launches-cinema-mode-turning-written-stories-into-full-length-ai-music-videos.html">Nguồn chính thức</a></p>]]></content:encoded>
+<media:thumbnail url="https://ml.globenewswire.com/Resource/Download/0631d06c-c2f6-4707-b257-3aabdc2244b3/meitu.jpg"/>
+</item>
+<item>
+<title>PixVerse V7 ra mắt, tạo video tới 60 giây trong một lượt</title>
+<link>https://pixverse.ai/en/blog/pixverse-unveils-v7</link>
+<guid isPermaLink="false">https://pixverse.ai/en/blog/pixverse-unveils-v7</guid>
+<pubDate>Tue, 15 Dec 2026 01:28:21 GMT</pubDate>
+<description>Chế độ beta tạo video nhiều cảnh có âm thanh tích hợp, dài tới 60 giây và độ phân giải tối đa 2K. V7 nhận ảnh, video và âm thanh tham chiếu, đồng thời cho đặt mốc thời gian trong prompt. Đáng thử nếu muốn dựng clip kể chuyện dài hơn mà bớt phải ghép nhiều đoạn ngắn.</description>
+<content:encoded><![CDATA[<p><img src="https://media.pixverse.ai/asset/blog/PixVerse%20V7%20%E5%8F%8C%E6%A6%9C%E7%B4%AB%E8%89%B2%E6%A8%AA%E5%B9%85.png?x-oss-process=style%2Fcover-webp-large" alt="PixVerse V7 ra mắt, tạo video tới 60 giây trong một lượt"></p><p>Chế độ beta tạo video nhiều cảnh có âm thanh tích hợp, dài tới 60 giây và độ phân giải tối đa 2K. V7 nhận ảnh, video và âm thanh tham chiếu, đồng thời cho đặt mốc thời gian trong prompt. Đáng thử nếu muốn dựng clip kể chuyện dài hơn mà bớt phải ghép nhiều đoạn ngắn.</p><p><a href="https://pixverse.ai/en/blog/pixverse-unveils-v7">Nguồn chính thức</a></p>]]></content:encoded>
+<media:thumbnail url="https://media.pixverse.ai/asset/blog/PixVerse%20V7%20%E5%8F%8C%E6%A6%9C%E7%B4%AB%E8%89%B2%E6%A8%AA%E5%B9%85.png?x-oss-process=style%2Fcover-webp-large"/>
+</item>
 <item>
 <title>Claude Code 2.1.347 cho thử quy tắc review trên PR cũ</title>
 <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.347</link>
