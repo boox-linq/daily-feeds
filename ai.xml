@@ -6,7 +6,45 @@
 <description>Tin AI về lập trình, tạo video và kiếm tiền.</description>
 <language>vi</language>
 <atom:link href="https://boox-linq.github.io/daily-feeds/ai.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 16 Dec 2026 01:01:34 GMT</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 01:01:06 GMT</lastBuildDate>
+<item>
+  <title>Claude Code 2.1.349 thử nghiệm nhận sự kiện từ máy chủ MCP</title>
+  <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.349</link>
+  <guid isPermaLink="true">https://github.com/anthropics/claude-code/releases/tag/v2.1.349</guid>
+  <description>Máy chủ MCP có thể gửi sự kiện vào phiên Claude Code qua beta tự bật trên Pro, Max và Ultra. Bản này cũng thêm biến chọn model cho web search và giảm nguy cơ chạy lại lệnh khi khôi phục phiên bị crash. Hữu ích nếu muốn agent nhận cập nhật từ công cụ mà không phải hỏi lại thủ công.</description>
+  <content:encoded><![CDATA[<p>Máy chủ MCP có thể gửi sự kiện vào phiên Claude Code qua beta tự bật trên Pro, Max và Ultra. Bản này cũng thêm biến chọn model cho web search và giảm nguy cơ chạy lại lệnh khi khôi phục phiên bị crash. Hữu ích nếu muốn agent nhận cập nhật từ công cụ mà không phải hỏi lại thủ công.</p><p><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.349">Nguồn chính thức</a></p>]]></content:encoded>
+</item>
+<item>
+  <title>Google Vids tăng hạn mức miễn phí lên tối đa 25 lượt tạo video</title>
+  <link>https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/</link>
+  <guid isPermaLink="true">https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/</guid>
+  <pubDate>Wed, 16 Dec 2026 17:00:00 GMT</pubDate>
+  <description>Google mở ưu đãi đến 31/01/2027 cho tài khoản cá nhân và Workspace, so với mức thông thường bốn lượt mỗi tháng. Vids dùng Omni 2.1 Flash và Lyria 3.5. Có thể tận dụng để thử nhiều phiên bản clip ngắn trước khi chọn dựng bản hoàn chỉnh.</description>
+  <content:encoded><![CDATA[<p>Google mở ưu đãi đến 31/01/2027 cho tài khoản cá nhân và Workspace, so với mức thông thường bốn lượt mỗi tháng. Vids dùng Omni 2.1 Flash và Lyria 3.5. Có thể tận dụng để thử nhiều phiên bản clip ngắn trước khi chọn dựng bản hoàn chỉnh.</p><p><a href="https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/">Nguồn chính thức</a></p>]]></content:encoded>
+</item>
+<item>
+  <title>GitHub Copilot app mở thử nghiệm MCP Apps tương tác</title>
+  <link>https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/</link>
+  <guid isPermaLink="true">https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/</guid>
+  <pubDate>Wed, 16 Dec 2026 16:50:00 GMT</pubDate>
+  <description>Copilot app nay có thể hiển thị biểu đồ, sơ đồ hoặc biểu mẫu do máy chủ MCP tương thích trả về, ngay trong chat hoặc ở bảng bên. Chẳng hạn có thể xem biểu đồ độ trễ từ Datadog hoặc mở sơ đồ Excalidraw mà không phải rời phiên.</description>
+  <content:encoded><![CDATA[<p>Copilot app nay có thể hiển thị biểu đồ, sơ đồ hoặc biểu mẫu do máy chủ MCP tương thích trả về, ngay trong chat hoặc ở bảng bên. Chẳng hạn có thể xem biểu đồ độ trễ từ Datadog hoặc mở sơ đồ Excalidraw mà không phải rời phiên.</p><p><a href="https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/">Nguồn chính thức</a></p>]]></content:encoded>
+</item>
+<item>
+  <title>Canva Dream Lab thêm tạo video và âm thanh trong cùng trình</title>
+  <link>https://www.canva.com/newsroom/news/dream-lab-video-generation/</link>
+  <guid isPermaLink="true">https://www.canva.com/newsroom/news/dream-lab-video-generation/</guid>
+  <description>Dream Lab gom hơn 15 model ảnh, video và âm thanh, gồm Seedance 2.5, Kling 4.0 Flash và MiniMax H3 Max cho video. Có thể thử cùng một cảnh trên nhiều model, so kết quả rồi mở clip trong Canva để cắt dựng. Một số model và tính năng cần gói trả phí hoặc dùng credit.</description>
+  <content:encoded><![CDATA[<p><img src="https://content-management-files.canva.com/9e21bf41-6544-4dd5-8089-57b6d3fd1df9/DreamLabLaunchNewsroomBanner.png" alt="Canva Dream Lab thêm tạo video và âm thanh trong cùng trình"></p><p>Dream Lab gom hơn 15 model ảnh, video và âm thanh, gồm Seedance 2.5, Kling 4.0 Flash và MiniMax H3 Max cho video. Có thể thử cùng một cảnh trên nhiều model, so kết quả rồi mở clip trong Canva để cắt dựng. Một số model và tính năng cần gói trả phí hoặc dùng credit.</p><p><a href="https://www.canva.com/newsroom/news/dream-lab-video-generation/">Nguồn chính thức</a></p>]]></content:encoded>
+  <media:thumbnail url="https://content-management-files.canva.com/9e21bf41-6544-4dd5-8089-57b6d3fd1df9/DreamLabLaunchNewsroomBanner.png"/>
+</item>
+<item>
+  <title>ByteDance giới thiệu Seedance 2.6 và 2.6 Flash</title>
+  <link>https://ai.byteplus.com/ark/region:ap-southeast-1/model/detail?Id=dreamina-seedance-2-6-flash</link>
+  <guid isPermaLink="true">https://ai.byteplus.com/ark/region:ap-southeast-1/model/detail?Id=dreamina-seedance-2-6-flash</guid>
+  <description>ModelArk liệt kê bản Flash tạo clip 4–30 giây, 720p hoặc 1080p, nhận tham chiếu ảnh, video hoặc âm thanh, có thể sửa hoặc nối dài clip. Đáng thử nếu cần kéo dài một cảnh sẵn có thay vì tạo lại; tài liệu đã có nhưng chưa xác minh quyền truy cập API cho từng tài khoản.</description>
+  <content:encoded><![CDATA[<p>ModelArk liệt kê bản Flash tạo clip 4–30 giây, 720p hoặc 1080p, nhận tham chiếu ảnh, video hoặc âm thanh, có thể sửa hoặc nối dài clip. Đáng thử nếu cần kéo dài một cảnh sẵn có thay vì tạo lại; tài liệu đã có nhưng chưa xác minh quyền truy cập API cho từng tài khoản.</p><p><a href="https://ai.byteplus.com/ark/region:ap-southeast-1/model/detail?Id=dreamina-seedance-2-6-flash">Nguồn chính thức</a></p>]]></content:encoded>
+</item>
 <item>
 <title>Codex CLI 0.178.0 cho chỉnh hướng tác vụ Persistent giữa chừng</title>
 <link>https://github.com/openai/codex/releases/tag/rust-v0.178.0</link>
