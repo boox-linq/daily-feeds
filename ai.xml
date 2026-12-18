@@ -6,7 +6,29 @@
 <description>Tin AI về lập trình, tạo video và kiếm tiền.</description>
 <language>vi</language>
 <atom:link href="https://boox-linq.github.io/daily-feeds/ai.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Thu, 17 Dec 2026 01:01:06 GMT</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 01:04:07 GMT</lastBuildDate>
+<item>
+<title>Claude Code 2.1.352 review cả chồng nhánh trong một lượt</title>
+<link>https://github.com/anthropics/claude-code/releases/tag/v2.1.352</link>
+<guid isPermaLink="true">https://github.com/anthropics/claude-code/releases/tag/v2.1.352</guid>
+<description>Lệnh /code-review --stack rà soát nhánh hiện tại và các nhánh mà nó dựa vào, rồi nhóm phát hiện theo từng nhánh. Bản này cũng sửa lỗi workflow agent chạy lại từ đầu sau khi hạn mức được đặt lại hoặc khi tiếp tục phiên. Hữu ích khi chia một tính năng lớn thành nhiều PR phụ thuộc nhau.</description>
+<content:encoded><![CDATA[<p>Lệnh /code-review --stack rà soát nhánh hiện tại và các nhánh mà nó dựa vào, rồi nhóm phát hiện theo từng nhánh. Bản này cũng sửa lỗi workflow agent chạy lại từ đầu sau khi hạn mức được đặt lại hoặc khi tiếp tục phiên. Hữu ích khi chia một tính năng lớn thành nhiều PR phụ thuộc nhau.</p><p><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.352">Nguồn chính thức</a></p>]]></content:encoded>
+</item>
+<item>
+<title>GitHub Copilot đồng bộ cấu hình cá nhân vào phiên cloud</title>
+<link>https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/</guid>
+<description>Copilot trên cloud có thể nạp skills, agent tùy chỉnh và hướng dẫn cá nhân từ thư mục .copilot trong repo dotfiles đã chọn. Nhờ vậy, cùng một bộ quy tắc có thể theo bạn qua nhiều repo và những phiên khởi chạy từ GitHub Mobile.</description>
+<content:encoded><![CDATA[<p>Copilot trên cloud có thể nạp skills, agent tùy chỉnh và hướng dẫn cá nhân từ thư mục .copilot trong repo dotfiles đã chọn. Nhờ vậy, cùng một bộ quy tắc có thể theo bạn qua nhiều repo và những phiên khởi chạy từ GitHub Mobile.</p><p><a href="https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/">Nguồn chính thức</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Google ADK Python 2.17.0 cập nhật phiên Gemini Live mà không ngắt kết nối</title>
+<link>https://github.com/google/adk-python/releases/tag/v2.17.0</link>
+<guid isPermaLink="true">https://github.com/google/adk-python/releases/tag/v2.17.0</guid>
+<pubDate>Thu, 17 Dec 2026 01:15:35 GMT</pubDate>
+<description>Bản 2.17.0 đã có trên PyPI. Phiên Gemini Live có thể nhận hướng dẫn hệ thống và bộ công cụ mới ngay khi trạng thái đổi, không cần kết nối lại. Bản này cũng cho đưa cả ứng dụng ADK lên dưới dạng máy chủ MCP, tiện khi muốn dùng lại một agent từ ứng dụng khác.</description>
+<content:encoded><![CDATA[<p>Bản 2.17.0 đã có trên PyPI. Phiên Gemini Live có thể nhận hướng dẫn hệ thống và bộ công cụ mới ngay khi trạng thái đổi, không cần kết nối lại. Bản này cũng cho đưa cả ứng dụng ADK lên dưới dạng máy chủ MCP, tiện khi muốn dùng lại một agent từ ứng dụng khác.</p><p><a href="https://github.com/google/adk-python/releases/tag/v2.17.0">Nguồn chính thức</a> · <a href="https://pypi.org/project/google-adk/2.17.0/">Gói PyPI</a></p>]]></content:encoded>
+</item>
 <item>
   <title>Claude Code 2.1.349 thử nghiệm nhận sự kiện từ máy chủ MCP</title>
   <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.349</link>
