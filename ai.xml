@@ -6,7 +6,29 @@
 <description>Tin AI về lập trình, tạo video và kiếm tiền.</description>
 <language>vi</language>
 <atom:link href="https://boox-linq.github.io/daily-feeds/ai.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Fri, 18 Dec 2026 01:04:07 GMT</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 01:06:15 GMT</lastBuildDate>
+<item>
+<title>Google ra mắt Gemini Helium trên API và AI Studio</title>
+<link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/</link>
+<guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/</guid>
+<pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+<description>Gemini Helium đã có trên gói miễn phí và trả phí của Gemini API. Giá tiêu chuẩn là 1,50 USD đầu vào và 7,50 USD đầu ra mỗi triệu token, tính cả token suy luận. Mô hình có 5 mức suy luận; nếu chuyển từ Hydrogen, nên đo token mỗi tác vụ và kiểm tra lại luồng PDF: mặc định API gửi ảnh trang, muốn kèm văn bản trích xuất phải bật rõ.</description>
+<content:encoded><![CDATA[<p>Gemini Helium đã có trên gói miễn phí và trả phí của Gemini API. Giá tiêu chuẩn là 1,50 USD đầu vào và 7,50 USD đầu ra mỗi triệu token, tính cả token suy luận. Mô hình có 5 mức suy luận; nếu chuyển từ Hydrogen, nên đo token mỗi tác vụ và kiểm tra lại luồng PDF: mặc định API gửi ảnh trang, muốn kèm văn bản trích xuất phải bật rõ.</p><p><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/">Nguồn chính thức</a> · <a href="https://aistudio.google.com/docs/pricing#gemini-helium">Bảng giá</a> · <a href="https://aistudio.google.com/docs/changelog#12-18-2026">Changelog API</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Claude Code 2.1.353 mở chính thức skills từ máy chủ MCP</title>
+<link>https://github.com/anthropics/claude-code/releases/tag/v2.1.353</link>
+<guid isPermaLink="true">https://github.com/anthropics/claude-code/releases/tag/v2.1.353</guid>
+<description>Skills do máy chủ MCP cung cấp đã hết giai đoạn thử nghiệm. Chế độ JSON của claude -p cũng trả thêm earlier_results khi công việc chạy nền mở lượt mới, giúp script giữ được câu trả lời từ các lượt trước. Bản này còn sửa lỗi /rewind có thể ghi đè hoặc xóa nhầm file sau khi tiếp tục một phiên.</description>
+<content:encoded><![CDATA[<p>Skills do máy chủ MCP cung cấp đã hết giai đoạn thử nghiệm. Chế độ JSON của claude -p cũng trả thêm earlier_results khi công việc chạy nền mở lượt mới, giúp script giữ được câu trả lời từ các lượt trước. Bản này còn sửa lỗi /rewind có thể ghi đè hoặc xóa nhầm file sau khi tiếp tục một phiên.</p><p><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.353">Nguồn chính thức</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Codex CLI 0.179.0 cho ghim tác vụ Cloud và khôi phục công cụ MCP</title>
+<link>https://github.com/openai/codex/releases/tag/rust-v0.179.0</link>
+<guid isPermaLink="true">https://github.com/openai/codex/releases/tag/rust-v0.179.0</guid>
+<description>Có thể ghim tác vụ Cloud trong danh sách agent. Bản mới cũng sửa lỗi phản hồi bị lặp hoặc thiếu khi kết nối lại phiên Cloud và khôi phục công cụ MCP ở các lượt sau nếu máy chủ HTTP gặp lỗi tạm thời lúc khởi động. Hữu ích khi theo dõi nhiều công việc dài cùng lúc.</description>
+<content:encoded><![CDATA[<p>Có thể ghim tác vụ Cloud trong danh sách agent. Bản mới cũng sửa lỗi phản hồi bị lặp hoặc thiếu khi kết nối lại phiên Cloud và khôi phục công cụ MCP ở các lượt sau nếu máy chủ HTTP gặp lỗi tạm thời lúc khởi động. Hữu ích khi theo dõi nhiều công việc dài cùng lúc.</p><p><a href="https://github.com/openai/codex/releases/tag/rust-v0.179.0">Nguồn chính thức</a></p>]]></content:encoded>
+</item>
 <item>
 <title>Claude Code 2.1.352 review cả chồng nhánh trong một lượt</title>
 <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.352</link>
