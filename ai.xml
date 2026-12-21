@@ -6,7 +6,15 @@
 <description>Tin AI về lập trình, tạo video và kiếm tiền.</description>
 <language>vi</language>
 <atom:link href="https://boox-linq.github.io/daily-feeds/ai.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sun, 20 Dec 2026 01:05:56 GMT</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 01:04:07 GMT</lastBuildDate>
+<item>
+<title>OpenCode 2.6.6 đưa plugin giao diện lên web và máy chủ từ xa</title>
+<link>https://github.com/anomalyco/opencode/releases/tag/v2.6.6</link>
+<guid isPermaLink="true">https://github.com/anomalyco/opencode/releases/tag/v2.6.6</guid>
+<pubDate>Sun, 20 Dec 2026 07:28:00 GMT</pubDate>
+<description>OpenCode mở thử nghiệm plugin giao diện cho bản Web và cho bản Desktop khi kết nối với máy chủ opencode serve từ xa. Plugin được tách riêng theo máy chủ, nên bạn có thể dùng phần mở rộng ngay trong phiên làm việc từ xa mà không phải quay về phiên cục bộ.</description>
+<content:encoded><![CDATA[<p>OpenCode mở thử nghiệm plugin giao diện cho bản Web và cho bản Desktop khi kết nối với máy chủ opencode serve từ xa. Plugin được tách riêng theo máy chủ, nên bạn có thể dùng phần mở rộng ngay trong phiên làm việc từ xa mà không phải quay về phiên cục bộ.</p><p><a href="https://github.com/anomalyco/opencode/releases/tag/v2.6.6">Ghi chú phát hành</a></p>]]></content:encoded>
+</item>
 <item>
 <title>Seedance 2.6 lên fal API, tạo video 4K có âm thanh</title>
 <link>https://fal.ai/models/bytedance/seedance-2.6/reference-to-video</link>
