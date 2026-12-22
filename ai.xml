@@ -6,7 +6,22 @@
 <description>Tin AI về lập trình, tạo video và kiếm tiền.</description>
 <language>vi</language>
 <atom:link href="https://boox-linq.github.io/daily-feeds/ai.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 21 Dec 2026 01:04:07 GMT</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 01:02:59 GMT</lastBuildDate>
+<item>
+<title>Claude Opus 5.6 và Sonnet 5.6 ra mắt, Claude Code đổi model mặc định</title>
+<link>https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</link>
+<guid isPermaLink="true">https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</guid>
+<description>Anthropic ra mắt Opus 5.6 và Sonnet 5.6 với giá API giữ nguyên: lần lượt 4/20 USD và 2/10 USD cho mỗi triệu token đầu vào/đầu ra. Claude Code 2.1.354 chuyển lựa chọn Opus và Sonnet mặc định sang 5.6 trên phần lớn gói và nhà cung cấp, với mức suy luận mặc định Medium. Nếu tích hợp API và từng tắt suy luận ở Sonnet 5.5, cần kiểm tra lại cấu hình: hai model mới không cho tắt suy luận.</description>
+<content:encoded><![CDATA[<p>Anthropic ra mắt Opus 5.6 và Sonnet 5.6 với giá API giữ nguyên: lần lượt 4/20 USD và 2/10 USD cho mỗi triệu token đầu vào/đầu ra. Claude Code 2.1.354 chuyển lựa chọn Opus và Sonnet mặc định sang 5.6 trên phần lớn gói và nhà cung cấp, với mức suy luận mặc định Medium. Nếu tích hợp API và từng tắt suy luận ở Sonnet 5.5, cần kiểm tra lại cấu hình: hai model mới không cho tắt suy luận.</p><p><a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">Nguồn chính thức</a> · <a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.354">Ghi chú Claude Code 2.1.354</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Claude tạm thời cho dùng gấp đôi hạn mức trên các gói đủ điều kiện</title>
+<link>https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion</link>
+<guid isPermaLink="true">https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion</guid>
+<pubDate>Mon, 21 Dec 2026 19:00:00 GMT</pubDate>
+<description>Trong đợt ưu đãi đến 07:00 ngày 04/01/2027 giờ Việt Nam, mức sử dụng chỉ tính một nửa vào hạn mức 5 giờ và hạn mức tuần trên các gói đủ điều kiện, kể cả Claude Code. Ưu đãi không áp dụng cho API hay usage credits. Nếu được cấp một lượt đặt lại hạn mức, dùng trong Settings → Usage trước 14:59 ngày 25/12 giờ Việt Nam.</description>
+<content:encoded><![CDATA[<p>Trong đợt ưu đãi đến 07:00 ngày 04/01/2027 giờ Việt Nam, mức sử dụng chỉ tính một nửa vào hạn mức 5 giờ và hạn mức tuần trên các gói đủ điều kiện, kể cả Claude Code. Ưu đãi không áp dụng cho API hay usage credits. Nếu được cấp một lượt đặt lại hạn mức, dùng trong Settings → Usage trước 14:59 ngày 25/12 giờ Việt Nam.</p><p><a href="https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion">Nguồn chính thức</a></p>]]></content:encoded>
+</item>
 <item>
 <title>OpenCode 2.6.6 đưa plugin giao diện lên web và máy chủ từ xa</title>
 <link>https://github.com/anomalyco/opencode/releases/tag/v2.6.6</link>
