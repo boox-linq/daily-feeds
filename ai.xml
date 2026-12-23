@@ -6,7 +6,31 @@
 <description>Tin AI về lập trình, tạo video và kiếm tiền.</description>
 <language>vi</language>
 <atom:link href="https://boox-linq.github.io/daily-feeds/ai.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 22 Dec 2026 01:02:59 GMT</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 01:00:28 GMT</lastBuildDate>
+<item>
+<title>Kimi K3.2 Flash ra mắt trên Kimi Code, API sẽ mở sau</title>
+<link>https://www.kimi.com/en/blog/kimi-k3-2-flash</link>
+<guid isPermaLink="true">https://www.kimi.com/en/blog/kimi-k3-2-flash</guid>
+<pubDate>Tue, 22 Dec 2026 02:09:18 GMT</pubDate>
+<description>Moonshot bắt đầu triển khai Kimi K3.2 Flash trên Kimi Code, Kimi Work, web và app. Model có cửa sổ ngữ cảnh 1 triệu token và nhận ảnh, video làm đầu vào. Đây là lựa chọn đáng thử cho việc đọc codebase hoặc chạy các tác vụ nhỏ song song. Giá API công bố là 0,30 USD đầu vào và 1,20 USD đầu ra mỗi triệu token; API và trọng số chưa mở khi công bố.</description>
+<media:thumbnail url="https://kimi-img.kimi.ai/pub/slides/kimi-fs/managed-assets/83d3cb46-f214-4f02-9a2a-1e798fa53f31.webp"/>
+<content:encoded><![CDATA[<img src="https://kimi-img.kimi.ai/pub/slides/kimi-fs/managed-assets/83d3cb46-f214-4f02-9a2a-1e798fa53f31.webp" alt="Kimi K3.2 Flash ra mắt trên Kimi Code, API sẽ mở sau"/><p>Moonshot bắt đầu triển khai Kimi K3.2 Flash trên Kimi Code, Kimi Work, web và app. Model có cửa sổ ngữ cảnh 1 triệu token và nhận ảnh, video làm đầu vào. Đây là lựa chọn đáng thử cho việc đọc codebase hoặc chạy các tác vụ nhỏ song song. Giá API công bố là 0,30 USD đầu vào và 1,20 USD đầu ra mỗi triệu token; API và trọng số chưa mở khi công bố.</p><p><a href="https://www.kimi.com/en/blog/kimi-k3-2-flash">Nguồn chính thức</a></p>]]></content:encoded>
+</item>
+<item>
+<title>OpenCode 2.6.7 mở rộng Persistent và cho xuất phiên ra Markdown</title>
+<link>https://github.com/anomalyco/opencode/releases/tag/v2.6.7</link>
+<guid isPermaLink="true">https://github.com/anomalyco/opencode/releases/tag/v2.6.7</guid>
+<pubDate>Tue, 22 Dec 2026 10:06:00 GMT</pubDate>
+<description>OpenCode mở rộng chế độ Persistent sang thêm các model tương thích dùng Responses API. Bản Desktop và Web cũng có thể xuất toàn bộ phiên ra Markdown hoặc JSON, hữu ích để lưu lại quá trình xử lý và bàn giao một tác vụ dài.</description>
+<content:encoded><![CDATA[<p>OpenCode mở rộng chế độ Persistent sang thêm các model tương thích dùng Responses API. Bản Desktop và Web cũng có thể xuất toàn bộ phiên ra Markdown hoặc JSON, hữu ích để lưu lại quá trình xử lý và bàn giao một tác vụ dài.</p><p><a href="https://github.com/anomalyco/opencode/releases/tag/v2.6.7">Nguồn chính thức</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Seedance 2.6 Flash có trên Arcads Studio và MCP</title>
+<link>https://www.arcads.ai/blog/how-to-use-seedance-2-6-flash</link>
+<guid isPermaLink="true">https://www.arcads.ai/blog/how-to-use-seedance-2-6-flash</guid>
+<description>Arcads bổ sung Seedance 2.6 Flash vào Studio, Workflows, Mark và MCP từ ngày 22/12. Bản Flash tạo clip 4–30 giây có âm thanh ở 720p hoặc 1080p. Có thể dùng để thử nhiều biến thể của một cảnh trước khi chọn bản render cuối. Đây là đợt mở trên Arcads, không phải xác nhận API Flash đã mở ở mọi nhà cung cấp.</description>
+<content:encoded><![CDATA[<p>Arcads bổ sung Seedance 2.6 Flash vào Studio, Workflows, Mark và MCP từ ngày 22/12. Bản Flash tạo clip 4–30 giây có âm thanh ở 720p hoặc 1080p. Có thể dùng để thử nhiều biến thể của một cảnh trước khi chọn bản render cuối. Đây là đợt mở trên Arcads, không phải xác nhận API Flash đã mở ở mọi nhà cung cấp.</p><p><a href="https://www.arcads.ai/blog/how-to-use-seedance-2-6-flash">Nguồn chính thức</a></p>]]></content:encoded>
+</item>
 <item>
 <title>Claude Opus 5.6 và Sonnet 5.6 ra mắt, Claude Code đổi model mặc định</title>
 <link>https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</link>
