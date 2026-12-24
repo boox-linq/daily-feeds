@@ -6,7 +6,23 @@
 <description>Tin AI về lập trình, tạo video và kiếm tiền.</description>
 <language>vi</language>
 <atom:link href="https://boox-linq.github.io/daily-feeds/ai.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 23 Dec 2026 01:00:28 GMT</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 01:05:03 GMT</lastBuildDate>
+<item>
+<title>Codex CLI 0.180.0 thêm cờ --effort và tiến độ tác vụ MCP</title>
+<link>https://github.com/openai/codex/releases/tag/rust-v0.180.0</link>
+<guid isPermaLink="true">https://github.com/openai/codex/releases/tag/rust-v0.180.0</guid>
+<pubDate>Wed, 23 Dec 2026 01:47:00 GMT</pubDate>
+<description>Codex CLI 0.180.0 cho đặt mức suy luận bằng --effort trong codex exec và codex review. Giao diện terminal và codex exec hiển thị tiến độ tác vụ MCP chạy lâu. Bản này cũng sửa lỗi /export bỏ sót tin nhắn khi lịch sử mới tải một phần. Hữu ích nếu chạy review tự động hoặc lưu toàn bộ phiên để bàn giao.</description>
+<content:encoded><![CDATA[<p>Codex CLI 0.180.0 cho đặt mức suy luận bằng --effort trong codex exec và codex review. Giao diện terminal và codex exec hiển thị tiến độ tác vụ MCP chạy lâu. Bản này cũng sửa lỗi /export bỏ sót tin nhắn khi lịch sử mới tải một phần. Hữu ích nếu chạy review tự động hoặc lưu toàn bộ phiên để bàn giao.</p><p><a href="https://github.com/openai/codex/releases/tag/rust-v0.180.0">Nguồn chính thức</a></p>]]></content:encoded>
+</item>
+<item>
+<title>fal đổi mức giảm giá FLUX 3.1 Video từ 50% xuống 25%</title>
+<link>https://fal.ai/models/blackforestlabs/flux-3.1/fast/text-to-video</link>
+<guid isPermaLink="true">https://fal.ai/models/blackforestlabs/flux-3.1/fast/text-to-video</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 GMT</pubDate>
+<description>Từ 15:00 ngày 23/12 giờ Việt Nam, fal giảm ưu đãi FLUX 3.1 Video từ 50% xuống 25% trên các endpoint được niêm yết. Ví dụ, Fast text-to-video 720p có giá niêm yết 0,10 USD/giây; với ưu đãi 25%, chi phí là 0,075 USD/giây trước các khoản khác nếu có. Mức giảm mới kéo dài đến 15:00 ngày 06/01/2027 giờ Việt Nam. Nên cập nhật dự toán nếu render nhiều clip.</description>
+<content:encoded><![CDATA[<p>Từ 15:00 ngày 23/12 giờ Việt Nam, fal giảm ưu đãi FLUX 3.1 Video từ 50% xuống 25% trên các endpoint được niêm yết. Ví dụ, Fast text-to-video 720p có giá niêm yết 0,10 USD/giây; với ưu đãi 25%, chi phí là 0,075 USD/giây trước các khoản khác nếu có. Mức giảm mới kéo dài đến 15:00 ngày 06/01/2027 giờ Việt Nam. Nên cập nhật dự toán nếu render nhiều clip.</p><p><a href="https://fal.ai/models/blackforestlabs/flux-3.1/fast/text-to-video">Nguồn chính thức</a></p>]]></content:encoded>
+</item>
 <item>
 <title>Kimi K3.2 Flash ra mắt trên Kimi Code, API sẽ mở sau</title>
 <link>https://www.kimi.com/en/blog/kimi-k3-2-flash</link>
