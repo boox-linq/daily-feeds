@@ -6,7 +6,39 @@
 <description>Tin AI về lập trình, tạo video và kiếm tiền.</description>
 <language>vi</language>
 <atom:link href="https://boox-linq.github.io/daily-feeds/ai.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Thu, 24 Dec 2026 01:05:03 GMT</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 01:00:13 GMT</lastBuildDate>
+<item>
+<title>Claude Code 2.1.358 đổi cách Auto Mode kiểm tra lệnh xóa trên Windows</title>
+<link>https://github.com/anthropics/claude-code/releases/tag/v2.1.358</link>
+<guid isPermaLink="true">https://github.com/anthropics/claude-code/releases/tag/v2.1.358</guid>
+<pubDate>Thu, 24 Dec 2026 03:55:00 GMT</pubDate>
+<description>Trên Windows với Git Bash, Auto Mode có thể kiểm tra lệnh rm không ghi rõ đường dẫn đích thay vì mặc định hỏi hoặc từ chối. Nếu quy trình yêu cầu duyệt mọi thao tác xóa, hãy dùng quy tắc quyền rõ ràng và kiểm thử thay vì dựa vào việc Auto Mode từng dừng để hỏi.</description>
+<content:encoded><![CDATA[<p>Trên Windows với Git Bash, Auto Mode có thể kiểm tra lệnh rm không ghi rõ đường dẫn đích thay vì mặc định hỏi hoặc từ chối. Nếu quy trình yêu cầu duyệt mọi thao tác xóa, hãy dùng quy tắc quyền rõ ràng và kiểm thử thay vì dựa vào việc Auto Mode từng dừng để hỏi.</p><p><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.358">Nguồn chính thức</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Tencent mở trọng số Hy4.1 Flash, model nhận ảnh và ngữ cảnh 1 triệu token</title>
+<link>https://huggingface.co/tencent/Hy4.1-flash</link>
+<guid isPermaLink="true">https://huggingface.co/tencent/Hy4.1-flash</guid>
+<pubDate>Thu, 24 Dec 2026 04:30:00 GMT</pubDate>
+<description>Hy4.1 Flash nhận văn bản và hình ảnh, xuất văn bản. Tencent phát hành trọng số BF16 và INT4; model có khoảng 220 tỷ tham số tổng, dù chỉ kích hoạt khoảng 12 tỷ mỗi token. Đây là lựa chọn để thử tác vụ đọc ảnh và xử lý nội dung dài qua API hoặc máy chủ đủ bộ nhớ, không phải model nhỏ để chạy trên máy cá nhân phổ thông.</description>
+<content:encoded><![CDATA[<p>Hy4.1 Flash nhận văn bản và hình ảnh, xuất văn bản. Tencent phát hành trọng số BF16 và INT4; model có khoảng 220 tỷ tham số tổng, dù chỉ kích hoạt khoảng 12 tỷ mỗi token. Đây là lựa chọn để thử tác vụ đọc ảnh và xử lý nội dung dài qua API hoặc máy chủ đủ bộ nhớ, không phải model nhỏ để chạy trên máy cá nhân phổ thông.</p><p><a href="https://huggingface.co/tencent/Hy4.1-flash">Nguồn chính thức</a></p>]]></content:encoded>
+</item>
+<item>
+<title>OpenAI Agents SDK Python 0.30.0 cho thống nhất đầu vào của guardrail</title>
+<link>https://github.com/openai/openai-agents-python/releases/tag/v0.30.0</link>
+<guid isPermaLink="true">https://github.com/openai/openai-agents-python/releases/tag/v0.30.0</guid>
+<pubDate>Thu, 24 Dec 2026 08:30:00 GMT</pubDate>
+<description>Tùy chọn input_guardrail_input_format cho phép dùng cùng định dạng trong luồng streaming và không streaming. Hữu ích khi một bộ kiểm tra đầu vào phải chặn nhất quán ở cả hai đường chạy. Hành vi mặc định không đổi; cần bật cấu hình phù hợp và kiểm thử cả hai chế độ.</description>
+<content:encoded><![CDATA[<p>Tùy chọn input_guardrail_input_format cho phép dùng cùng định dạng trong luồng streaming và không streaming. Hữu ích khi một bộ kiểm tra đầu vào phải chặn nhất quán ở cả hai đường chạy. Hành vi mặc định không đổi; cần bật cấu hình phù hợp và kiểm thử cả hai chế độ.</p><p><a href="https://github.com/openai/openai-agents-python/releases/tag/v0.30.0">Nguồn chính thức</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Qwen Code 0.31.1 thêm Goal Stages và ghép máy chạy từ xa</title>
+<link>https://github.com/QwenLM/qwen-code/releases/tag/v0.31.1</link>
+<guid isPermaLink="true">https://github.com/QwenLM/qwen-code/releases/tag/v0.31.1</guid>
+<pubDate>Thu, 24 Dec 2026 08:30:00 GMT</pubDate>
+<description>Qwen Code thêm Goal Stages để lưu trạng thái từng chặng của mục tiêu dài và bổ sung ghép máy chạy từ xa trong Web Shell. Bản này cũng cho cấu hình model video trên CLI/Web Shell và theo dõi tác vụ tạo video để tìm lại kết quả cục bộ.</description>
+<content:encoded><![CDATA[<p>Qwen Code thêm Goal Stages để lưu trạng thái từng chặng của mục tiêu dài và bổ sung ghép máy chạy từ xa trong Web Shell. Bản này cũng cho cấu hình model video trên CLI/Web Shell và theo dõi tác vụ tạo video để tìm lại kết quả cục bộ.</p><p><a href="https://github.com/QwenLM/qwen-code/releases/tag/v0.31.1">Nguồn chính thức</a></p>]]></content:encoded>
+</item>
 <item>
 <title>Codex CLI 0.180.0 thêm cờ --effort và tiến độ tác vụ MCP</title>
 <link>https://github.com/openai/codex/releases/tag/rust-v0.180.0</link>
