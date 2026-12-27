@@ -6,7 +6,32 @@
 <description>Tin AI về lập trình, tạo video và kiếm tiền.</description>
 <language>vi</language>
 <atom:link href="https://boox-linq.github.io/daily-feeds/ai.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sat, 26 Dec 2026 01:04:52 GMT</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 01:00:55 GMT</lastBuildDate>
+<item>
+<title>Cuddler kết thúc ưu đãi 50% cho Seedance 2.6</title>
+<link>https://platform.cuddler.ai/models/seedance-2.6</link>
+<guid isPermaLink="true">https://platform.cuddler.ai/models/seedance-2.6</guid>
+<pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+<description>Theo changelog, ưu đãi ra mắt của Seedance 2.6 trên API Cuddler kết thúc lúc 07:00 ngày 27/12 giờ Việt Nam. Giá chuẩn video 16:9 tương đương khoảng 0,38 USD/giây ở 720p, 0,93 USD/giây ở 1080p và 1,52 USD/giây ở 4K. Một lượt tạo 10 giây 1080p khoảng 9,30 USD; nên tính cả số lần thử khi dự trù ngân sách. Đây là giá riêng của Cuddler.</description>
+<content:encoded><![CDATA[<p>Theo changelog, ưu đãi ra mắt của Seedance 2.6 trên API Cuddler kết thúc lúc 07:00 ngày 27/12 giờ Việt Nam. Giá chuẩn video 16:9 tương đương khoảng 0,38 USD/giây ở 720p, 0,93 USD/giây ở 1080p và 1,52 USD/giây ở 4K. Một lượt tạo 10 giây 1080p khoảng 9,30 USD; nên tính cả số lần thử khi dự trù ngân sách. Đây là giá riêng của Cuddler.</p><p><a href="https://platform.cuddler.ai/models/seedance-2.6">Nguồn gốc</a></p>]]></content:encoded>
+</item>
+<item>
+<title>ZCode mở đợt 2 tặng 100 triệu token GLM-5.4</title>
+<link>https://x.com/zcode_ai/status/2136417258276569553</link>
+<guid isPermaLink="true">https://x.com/zcode_ai/status/2136417258276569553</guid>
+<pubDate>Sat, 26 Dec 2026 16:00:00 GMT</pubDate>
+<description>Theo thông báo của ZCode, đợt 2 mở lúc 23:00 ngày 26/12 giờ Việt Nam. Số suất có hạn, mỗi tài khoản và thiết bị nhận một lần cho cả hai đợt. Nếu ứng dụng chính thức còn hiện pop-up, có thể nhận và dùng qua Start Plan đến 08:00 ngày 28/12 giờ Việt Nam. Gói không dùng được qua API; chưa xác minh còn suất.</description>
+<content:encoded><![CDATA[<p><img src="https://pbs.twimg.com/media/HaYUEShaoAAQM1Z.jpg" alt="Lịch nhận token GLM-5.4 của ZCode"/></p><p>Theo thông báo của ZCode, đợt 2 mở lúc 23:00 ngày 26/12 giờ Việt Nam. Số suất có hạn, mỗi tài khoản và thiết bị nhận một lần cho cả hai đợt. Nếu ứng dụng chính thức còn hiện pop-up, có thể nhận và dùng qua Start Plan đến 08:00 ngày 28/12 giờ Việt Nam. Gói không dùng được qua API; chưa xác minh còn suất.</p><p><a href="https://x.com/zcode_ai/status/2136417258276569553">Nguồn gốc</a></p>]]></content:encoded>
+<media:thumbnail url="https://pbs.twimg.com/media/HaYUEShaoAAQM1Z.jpg"/>
+</item>
+<item>
+<title>OpenCode Native preview.10 cải thiện plugin cục bộ và luồng ACP</title>
+<link>https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.10</link>
+<guid isPermaLink="true">https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.10</guid>
+<pubDate>Sat, 26 Dec 2026 12:11:00 GMT</pubDate>
+<description>Bản thử nghiệm của giao diện terminal viết bằng Rust nhận đường dẫn plugin trong thư mục home và chuyển tiếp phần văn bản hoặc suy luận chỉ xuất hiện ở sự kiện kết thúc qua ACP. Bản tải kèm máy chủ OpenCode 2.6.7; không phải bản nâng cấp stable.</description>
+<content:encoded><![CDATA[<p>Bản thử nghiệm của giao diện terminal viết bằng Rust nhận đường dẫn plugin trong thư mục home và chuyển tiếp phần văn bản hoặc suy luận chỉ xuất hiện ở sự kiện kết thúc qua ACP. Bản tải kèm máy chủ OpenCode 2.6.7; không phải bản nâng cấp stable.</p><p><a href="https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.10">Nguồn gốc</a></p>]]></content:encoded>
+</item>
 <item>
 <title>Google Antigravity reset quota Gemini mà không dời lịch tuần</title>
 <link>https://x.com/antigravity/status/2136234006907883978</link>
