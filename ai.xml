@@ -6,7 +6,15 @@
 <description>Tin AI về lập trình, tạo video và kiếm tiền.</description>
 <language>vi</language>
 <atom:link href="https://boox-linq.github.io/daily-feeds/ai.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sun, 27 Dec 2026 01:00:55 GMT</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 01:00:12 GMT</lastBuildDate>
+<item>
+<title>fal ngừng API video thời gian thực Decart Lucy 2.6</title>
+<link>https://fal.ai/changelog#:~:text=Lucy%202%206%20is%20being%20deprecated</link>
+<guid isPermaLink="true">https://fal.ai/changelog#:~:text=Lucy%202%206%20is%20being%20deprecated</guid>
+<pubDate>Sun, 27 Dec 2026 08:00:00 GMT</pubDate>
+<description>Endpoint decart/lucy-2-6/realtime trên fal ngừng hoạt động từ 15:00 ngày 27/12 giờ Việt Nam. fal gợi ý Eden Live 5B Video để tiếp tục xử lý video thời gian thực. Nếu đang dùng Lucy, nên kiểm tra lại tham số và độ trễ trước khi chuyển; đây không phải thông báo ngừng Lucy trên mọi nền tảng.</description>
+<content:encoded><![CDATA[<p>Endpoint decart/lucy-2-6/realtime trên fal ngừng hoạt động từ 15:00 ngày 27/12 giờ Việt Nam. fal gợi ý Eden Live 5B Video để tiếp tục xử lý video thời gian thực. Nếu đang dùng Lucy, nên kiểm tra lại tham số và độ trễ trước khi chuyển; đây không phải thông báo ngừng Lucy trên mọi nền tảng.</p><p><a href="https://fal.ai/changelog#:~:text=Lucy%202%206%20is%20being%20deprecated">Thông báo ngừng hỗ trợ</a> · <a href="https://fal.ai/models/vast/eden-live-5b-video/api">API Eden Live 5B Video</a></p>]]></content:encoded>
+</item>
 <item>
 <title>Cuddler kết thúc ưu đãi 50% cho Seedance 2.6</title>
 <link>https://platform.cuddler.ai/models/seedance-2.6</link>
