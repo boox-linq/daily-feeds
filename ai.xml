@@ -6,7 +6,39 @@
 <description>Tin AI về lập trình, tạo video và kiếm tiền.</description>
 <language>vi</language>
 <atom:link href="https://boox-linq.github.io/daily-feeds/ai.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 29 Dec 2026 01:05:34 GMT</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 01:01:04 GMT</lastBuildDate>
+<item>
+<title>MiniCPM-o 5.5 phát hành trọng số cho agent nghe, nhìn và gọi tool đồng thời</title>
+<link>https://huggingface.co/openbmb/MiniCPM-o-5_5-gguf</link>
+<guid isPermaLink="true">https://huggingface.co/openbmb/MiniCPM-o-5_5-gguf</guid>
+<pubDate>Tue, 29 Dec 2026 15:14:30 GMT</pubDate>
+<description>OpenBMB phát hành trọng số MiniCPM-o 5.5 theo Apache 2.0, sau khi mở API ngày 23/12. Model MoE 35B-A3B có thể liên tục nhận video/âm thanh, nói và suy luận trong lúc gọi tool. Có bản GGUF cho triển khai local; nhóm phát triển báo cáo nguyên mẫu tương tác thời gian thực trên iPad M4 dùng 7,58 GiB bộ nhớ với tối ưu riêng. Đây không phải cam kết chạy được trên mọi điện thoại hoặc GPU 8 GB; đáng theo dõi nếu xây trợ lý giọng nói hoặc màn hình thời gian thực.</description>
+<content:encoded><![CDATA[<p>OpenBMB phát hành trọng số MiniCPM-o 5.5 theo Apache 2.0, sau khi mở API ngày 23/12. Model MoE 35B-A3B có thể liên tục nhận video/âm thanh, nói và suy luận trong lúc gọi tool. Có bản GGUF cho triển khai local; nhóm phát triển báo cáo nguyên mẫu tương tác thời gian thực trên iPad M4 dùng 7,58 GiB bộ nhớ với tối ưu riêng. Đây không phải cam kết chạy được trên mọi điện thoại hoặc GPU 8 GB; đáng theo dõi nếu xây trợ lý giọng nói hoặc màn hình thời gian thực.</p><p><a href="https://huggingface.co/openbmb/MiniCPM-o-5_5-gguf">Nguồn chính thức</a> · <a href="https://x.com/OpenBMB/status/2137930266375340216">Thông báo phát hành</a> · <a href="https://github.com/OpenBMB/MiniCPM-o">Mã nguồn</a></p>]]></content:encoded>
+</item>
+<item>
+<title>OpenCode 2.7.0 đổi cách cấp quyền cho Code Mode và subagent</title>
+<link>https://github.com/anomalyco/opencode/releases/tag/v2.7.0</link>
+<guid isPermaLink="true">https://github.com/anomalyco/opencode/releases/tag/v2.7.0</guid>
+<pubDate>Tue, 29 Dec 2026 08:51:00 GMT</pubDate>
+<description>Bản 2.7.0 chuyển truy cập web sang fetch trong Code Mode và thêm quyền opencode_api theo từng route API, thay cách gọi qua shell trước đây. Subagent đợi tác vụ nền trước khi báo kết quả; checkpoint khi nén context lưu cả subagent và công việc đang chạy. Đây là cập nhật đáng chú ý nếu đang làm agent harness hoặc có cấu hình quyền riêng: nên kiểm tra lại các rule execute, webfetch và opencode_api trước khi nâng cấp.</description>
+<content:encoded><![CDATA[<p>Bản 2.7.0 chuyển truy cập web sang fetch trong Code Mode và thêm quyền opencode_api theo từng route API, thay cách gọi qua shell trước đây. Subagent đợi tác vụ nền trước khi báo kết quả; checkpoint khi nén context lưu cả subagent và công việc đang chạy. Đây là cập nhật đáng chú ý nếu đang làm agent harness hoặc có cấu hình quyền riêng: nên kiểm tra lại các rule execute, webfetch và opencode_api trước khi nâng cấp.</p><p><a href="https://github.com/anomalyco/opencode/releases/tag/v2.7.0">Nguồn chính thức</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Antigravity CLI 1.6.5 hiển thị nhóm quota đang giới hạn model</title>
+<link>https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.5</link>
+<guid isPermaLink="true">https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.5</guid>
+<pubDate>Tue, 29 Dec 2026 03:24:00 GMT</pubDate>
+<description>Bản CLI 1.6.5 thêm model.quota_bucket vào JSON của status line tùy chỉnh, cho biết nhóm quota đang giới hạn model được chọn. Ngoài ra cải thiện tốc độ /resume với lịch sử dài, streaming khi chạy không tương tác và kết nối lại remote agent bị rớt. Có thể dùng dữ liệu quota để theo dõi hạn mức trong terminal; đây không phải tăng quota.</description>
+<content:encoded><![CDATA[<p>Bản CLI 1.6.5 thêm model.quota_bucket vào JSON của status line tùy chỉnh, cho biết nhóm quota đang giới hạn model được chọn. Ngoài ra cải thiện tốc độ /resume với lịch sử dài, streaming khi chạy không tương tác và kết nối lại remote agent bị rớt. Có thể dùng dữ liệu quota để theo dõi hạn mức trong terminal; đây không phải tăng quota.</p><p><a href="https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.5">Nguồn chính thức</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Qwen Code 0.34.0 tự nối lại MCP và giới hạn tool call</title>
+<link>https://github.com/QwenLM/qwen-code/releases/tag/v0.34.0</link>
+<guid isPermaLink="true">https://github.com/QwenLM/qwen-code/releases/tag/v0.34.0</guid>
+<pubDate>Tue, 29 Dec 2026 01:00:00 GMT</pubDate>
+<description>Qwen Code 0.34.0 tự nối lại MCP server bị mất kết nối trong qwen serve và ACP, khôi phục tool và đăng ký sự kiện. Harness ACP bổ sung tua lại phiên, quản lý mục tiêu, câu hỏi phụ và subagent chạy nền. Một turn mặc định tối đa 1.000 tool call. Đây là ví dụ thực tế về phục hồi lỗi và giới hạn vòng lặp ở lớp agent harness.</description>
+<content:encoded><![CDATA[<p>Qwen Code 0.34.0 tự nối lại MCP server bị mất kết nối trong qwen serve và ACP, khôi phục tool và đăng ký sự kiện. Harness ACP bổ sung tua lại phiên, quản lý mục tiêu, câu hỏi phụ và subagent chạy nền. Một turn mặc định tối đa 1.000 tool call. Đây là ví dụ thực tế về phục hồi lỗi và giới hạn vòng lặp ở lớp agent harness.</p><p><a href="https://github.com/QwenLM/qwen-code/releases/tag/v0.34.0">Nguồn chính thức</a></p>]]></content:encoded>
+</item>
 <item>
 <title>OpenClaw 2026.12.22 tiếp tục tác vụ sau khi Gateway khởi động lại</title>
 <link>https://github.com/openclaw/openclaw/releases/tag/v2026.12.22</link>
