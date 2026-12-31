@@ -6,7 +6,48 @@
 <description>Tin AI về lập trình, tạo video và kiếm tiền.</description>
 <language>vi</language>
 <atom:link href="https://boox-linq.github.io/daily-feeds/ai.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 30 Dec 2026 01:01:04 GMT</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 01:00:54 GMT</lastBuildDate>
+<item>
+<title>Higgsfield bắt đầu nhận phim Arena Zero, giải chính 50.000 USD</title>
+<link>https://higgsfield.ai/contests/arena-zero</link>
+<guid isPermaLink="true">https://higgsfield.ai/contests/arena-zero</guid>
+<pubDate>Wed, 30 Dec 2026 22:00:00 GMT</pubDate>
+<description>Theo lịch chính thức, cổng nộp phim mở từ 05:00 ngày 31/12/2026 đến 05:00 ngày 07/01/2027 (giờ Việt Nam). Người dự thi từ 18 tuổi, thi cá nhân hoặc nhóm tối đa 4 người, làm một tập phim 5–15 phút trong thế giới Arena Zero trên Higgsfield. Cần đăng công khai bản đầy đủ lên cả YouTube và Instagram, rồi nộp hai liên kết qua Contest Project. Ban giám khảo chọn người thắng, không tính lượt xem hay lượt thích. Chỉ Grand Prix có tiền mặt; 15 giải khác nhận credit, không phải thù lao cho mỗi video.</description>
+<media:thumbnail url="https://assets.higgsfield.ai/tanstack/assets/52849fb8-d7A8OtxSA1ZnEFhM.webp"/>
+<content:encoded><![CDATA[<p>Theo lịch chính thức, cổng nộp phim mở từ 05:00 ngày 31/12/2026 đến 05:00 ngày 07/01/2027 (giờ Việt Nam). Người dự thi từ 18 tuổi, thi cá nhân hoặc nhóm tối đa 4 người, làm một tập phim 5–15 phút trong thế giới Arena Zero trên Higgsfield. Cần đăng công khai bản đầy đủ lên cả YouTube và Instagram, rồi nộp hai liên kết qua Contest Project. Ban giám khảo chọn người thắng, không tính lượt xem hay lượt thích. Chỉ Grand Prix có tiền mặt; 15 giải khác nhận credit, không phải thù lao cho mỗi video.</p><p><img src="https://assets.higgsfield.ai/tanstack/assets/52849fb8-d7A8OtxSA1ZnEFhM.webp" alt="Higgsfield bắt đầu nhận phim Arena Zero, giải chính 50.000 USD"/></p><p><a href="https://higgsfield.ai/contests/arena-zero">Xem nguồn</a> · <a href="https://higgsfield.ai/creator-hub/changelog/2026-12">Cơ cấu giải</a></p>]]></content:encoded>
+</item>
+<item>
+<title>OpenCode Native preview.11 cho hoàn tác hội thoại nhưng giữ thay đổi trong tệp</title>
+<link>https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.11</link>
+<guid isPermaLink="true">https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.11</guid>
+<pubDate>Wed, 30 Dec 2026 21:05:00 GMT</pubDate>
+<description>Bản thử nghiệm giao diện terminal viết bằng Rust cho phép quay lại một mốc trò chuyện mà không cần bỏ phần mã đã sửa. Tính năng này hữu ích khi kết quả sửa tệp vẫn đúng nhưng muốn thử lại cách hướng dẫn agent. Bản này còn ẩn giá trị cờ chứa bí mật khỏi log và không in lại phần trả lời dở của lượt chạy phải thử lại. Đây là bản preview đi kèm máy chủ OpenCode 2.7.0, không phải bản ổn định mới của máy chủ.</description>
+<content:encoded><![CDATA[<p>Bản thử nghiệm giao diện terminal viết bằng Rust cho phép quay lại một mốc trò chuyện mà không cần bỏ phần mã đã sửa. Tính năng này hữu ích khi kết quả sửa tệp vẫn đúng nhưng muốn thử lại cách hướng dẫn agent. Bản này còn ẩn giá trị cờ chứa bí mật khỏi log và không in lại phần trả lời dở của lượt chạy phải thử lại. Đây là bản preview đi kèm máy chủ OpenCode 2.7.0, không phải bản ổn định mới của máy chủ.</p><p><a href="https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.11">Xem nguồn</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Antigravity CLI 1.6.6 báo lỗi ngay nếu chạy script khi chưa đăng nhập</title>
+<link>https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.6</link>
+<guid isPermaLink="true">https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.6</guid>
+<pubDate>Wed, 30 Dec 2026 05:03:00 GMT</pubDate>
+<description>Khi chưa xác thực, các lệnh dùng -p hoặc --input-format stream-json mặc định trả lỗi ngay thay vì có thể dừng chờ nhập mã OAuth trên terminal tương tác. Nếu gọi CLI từ script, nên đăng nhập trước bằng agy login và xử lý lỗi xác thực riêng. Khi bật thông báo, CLI cũng đợi công việc nền ngoài daemon kết thúc trước khi báo sẵn sàng.</description>
+<content:encoded><![CDATA[<p>Khi chưa xác thực, các lệnh dùng -p hoặc --input-format stream-json mặc định trả lỗi ngay thay vì có thể dừng chờ nhập mã OAuth trên terminal tương tác. Nếu gọi CLI từ script, nên đăng nhập trước bằng agy login và xử lý lỗi xác thực riêng. Khi bật thông báo, CLI cũng đợi công việc nền ngoài daemon kết thúc trước khi báo sẵn sàng.</p><p><a href="https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.6">Xem nguồn</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Qwen Code 0.35.0 cho duyệt và hoàn tác skill học từ phiên làm việc</title>
+<link>https://github.com/QwenLM/qwen-code/releases/tag/v0.35.0</link>
+<guid isPermaLink="true">https://github.com/QwenLM/qwen-code/releases/tag/v0.35.0</guid>
+<pubDate>Wed, 30 Dec 2026 05:02:00 GMT</pubDate>
+<description>Qwen Code cho cài bản nháp SKILL.md từ kinh nghiệm đã xác nhận trong Event Inbox vào workspace cục bộ tin cậy. Daemon tạo nội dung, yêu cầu xác nhận rõ ràng và lưu dấu vết để có thể hoàn tác. Cách này giúp thử một quy trình mới mà không mặc nhiên áp dụng cho mọi dự án. Bản này cũng thêm Swarm để điều phối nhiều phiên; tính năng thử nghiệm mặc định tắt.</description>
+<content:encoded><![CDATA[<p>Qwen Code cho cài bản nháp SKILL.md từ kinh nghiệm đã xác nhận trong Event Inbox vào workspace cục bộ tin cậy. Daemon tạo nội dung, yêu cầu xác nhận rõ ràng và lưu dấu vết để có thể hoàn tác. Cách này giúp thử một quy trình mới mà không mặc nhiên áp dụng cho mọi dự án. Bản này cũng thêm Swarm để điều phối nhiều phiên; tính năng thử nghiệm mặc định tắt.</p><p><a href="https://github.com/QwenLM/qwen-code/releases/tag/v0.35.0">Xem nguồn</a> · <a href="https://github.com/QwenLM/qwen-code/pull/23102">Cơ chế cài và hoàn tác</a></p>]]></content:encoded>
+</item>
+<item>
+<title>fal hỗ trợ lưu trạng thái chỉnh ảnh nhiều lượt với GPT Image 2.6</title>
+<link>https://fal.ai/models/openai/gpt-image-2.6/flare/edit/api</link>
+<guid isPermaLink="true">https://fal.ai/models/openai/gpt-image-2.6/flare/edit/api</guid>
+<pubDate>Wed, 30 Dec 2026 03:23:00 GMT</pubDate>
+<description>API chỉnh ảnh Flare và Sunburst trên fal thêm tùy chọn return_edit_state. Khi nhận được encrypted_edit_state, ứng dụng có thể gửi nguyên giá trị đó cùng ảnh kết quả mới nhất ở vị trí đầu để tiếp tục sửa, giúp giữ chi tiết giữa các lượt. Có thể kèm tối đa một ảnh tham chiếu khi tiếp tục. Lượt sửa nối tiếp tốn thêm token đầu vào. Đây là tính năng chỉnh ảnh, không bảo đảm tính nhất quán nhân vật trong video.</description>
+<content:encoded><![CDATA[<p>API chỉnh ảnh Flare và Sunburst trên fal thêm tùy chọn return_edit_state. Khi nhận được encrypted_edit_state, ứng dụng có thể gửi nguyên giá trị đó cùng ảnh kết quả mới nhất ở vị trí đầu để tiếp tục sửa, giúp giữ chi tiết giữa các lượt. Có thể kèm tối đa một ảnh tham chiếu khi tiếp tục. Lượt sửa nối tiếp tốn thêm token đầu vào. Đây là tính năng chỉnh ảnh, không bảo đảm tính nhất quán nhân vật trong video.</p><p><a href="https://fal.ai/models/openai/gpt-image-2.6/flare/edit/api">Xem nguồn</a> · <a href="https://fal.ai/models/openai/gpt-image-2.6/sunburst/edit/api">Sunburst</a> · <a href="https://fal.ai/changelog">Nhật ký cập nhật</a></p>]]></content:encoded>
+</item>
 <item>
 <title>MiniCPM-o 5.5 phát hành trọng số cho agent nghe, nhìn và gọi tool đồng thời</title>
 <link>https://huggingface.co/openbmb/MiniCPM-o-5_5-gguf</link>
