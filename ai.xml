@@ -6,7 +6,39 @@
 <description>Tin AI về lập trình, tạo video và kiếm tiền.</description>
 <language>vi</language>
 <atom:link href="https://boox-linq.github.io/daily-feeds/ai.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Thu, 31 Dec 2026 01:00:54 GMT</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 01:04:48 GMT</lastBuildDate>
+<item>
+<title>OpenClaw 2026.12.25 tránh ghi đè bản lưu mới hơn khi đồng bộ từ sandbox</title>
+<link>https://github.com/openclaw/openclaw/releases/tag/v2026.12.25</link>
+<guid isPermaLink="true">https://github.com/openclaw/openclaw/releases/tag/v2026.12.25</guid>
+<pubDate>Thu, 31 Dec 2026 12:40:00 GMT</pubDate>
+<description>OpenClaw sửa lỗi thay đổi trong sandbox có thể ghi đè phiên bản mới hơn đã lưu trên máy chính. Bản phát hành ngày 31/12 cũng sửa việc tác vụ định kỳ gửi lại webhook sau khi khởi động lại và cho tác vụ theo lịch thử lại khi máy thức dậy. Nếu chạy agent song song với người sửa mã, nên kiểm tra tình huống cả hai cùng sửa một tệp.</description>
+<content:encoded><![CDATA[<p>OpenClaw sửa lỗi thay đổi trong sandbox có thể ghi đè phiên bản mới hơn đã lưu trên máy chính. Bản phát hành ngày 31/12 cũng sửa việc tác vụ định kỳ gửi lại webhook sau khi khởi động lại và cho tác vụ theo lịch thử lại khi máy thức dậy. Nếu chạy agent song song với người sửa mã, nên kiểm tra tình huống cả hai cùng sửa một tệp.</p><p><a href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.25">Nguồn chính thức</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Qwen công bố Qwen-Audio-4-TTS có mặt toàn cầu, hỗ trợ lồng tiếng Việt</title>
+<link>https://x.com/Alibaba_Qwen/status/2138474505819578682</link>
+<guid isPermaLink="true">https://x.com/Alibaba_Qwen/status/2138474505819578682</guid>
+<pubDate>Thu, 31 Dec 2026 03:17:07 GMT</pubDate>
+<description>Ngày 31/12, Qwen thông báo Qwen-Audio-4-TTS đã có mặt trên toàn cầu, sau khi Model Studio liệt kê model ngày 30/12. Tài liệu Alibaba Cloud có mã tiếng Việt vi, cho đặt thời lượng mục tiêu và nhấn từ khi tổng hợp giọng nói. Có thể thử khớp một câu thoại với độ dài cảnh quay trước khi dựng cả video. Thời lượng là mục tiêu, không bảo đảm khớp chính xác từng khung hình.</description>
+<content:encoded><![CDATA[<p>Ngày 31/12, Qwen thông báo Qwen-Audio-4-TTS đã có mặt trên toàn cầu, sau khi Model Studio liệt kê model ngày 30/12. Tài liệu Alibaba Cloud có mã tiếng Việt vi, cho đặt thời lượng mục tiêu và nhấn từ khi tổng hợp giọng nói. Có thể thử khớp một câu thoại với độ dài cảnh quay trước khi dựng cả video. Thời lượng là mục tiêu, không bảo đảm khớp chính xác từng khung hình.</p><p><a href="https://x.com/Alibaba_Qwen/status/2138474505819578682">Nguồn chính thức</a> · <a href="https://www.alibabacloud.com/help/en/model-studio/tts-model">Tài liệu TTS</a> · <a href="https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-voice-list">Ngôn ngữ hỗ trợ</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Antigravity CLI 1.6.7 đổi cách xử lý khi nhóm agent cạn quota</title>
+<link>https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.7</link>
+<guid isPermaLink="true">https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.7</guid>
+<pubDate>Thu, 31 Dec 2026 03:16:00 GMT</pubDate>
+<description>Với nhóm /swarm mới, khi hết quota hoặc công suất, agent được hướng dẫn báo model gặp giới hạn và chờ, trừ khi người dùng hoặc skill đang chạy yêu cầu đổi model. Thay đổi giúp tránh tiêu nhầm hạn mức của model khác. Đây là hướng dẫn trong prompt, không phải cơ chế chặn cứng. Nhóm cũ mở lại vẫn dùng prompt trước đó.</description>
+<content:encoded><![CDATA[<p>Với nhóm /swarm mới, khi hết quota hoặc công suất, agent được hướng dẫn báo model gặp giới hạn và chờ, trừ khi người dùng hoặc skill đang chạy yêu cầu đổi model. Thay đổi giúp tránh tiêu nhầm hạn mức của model khác. Đây là hướng dẫn trong prompt, không phải cơ chế chặn cứng. Nhóm cũ mở lại vẫn dùng prompt trước đó.</p><p><a href="https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.7">Nguồn chính thức</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Qwen Code 0.35.1 đổi mặc định xin quyền trong SDK Python và TypeScript</title>
+<link>https://github.com/QwenLM/qwen-code/releases/tag/v0.35.1</link>
+<guid isPermaLink="true">https://github.com/QwenLM/qwen-code/releases/tag/v0.35.1</guid>
+<pubDate>Thu, 31 Dec 2026 01:38:00 GMT</pubDate>
+<description>Trên CLI tương thích, phiên stream-JSON khởi tạo từ SDK Python hoặc TypeScript mặc định dùng Ask Permissions. Nếu ứng dụng không có hàm xử lý yêu cầu phê duyệt, các thao tác cần duyệt sẽ bị từ chối. Cấu hình chế độ rõ ràng vẫn được ưu tiên. Nên kiểm tra luồng xin quyền khi nâng cấp công cụ tự động chạy không có người trực.</description>
+<content:encoded><![CDATA[<p>Trên CLI tương thích, phiên stream-JSON khởi tạo từ SDK Python hoặc TypeScript mặc định dùng Ask Permissions. Nếu ứng dụng không có hàm xử lý yêu cầu phê duyệt, các thao tác cần duyệt sẽ bị từ chối. Cấu hình chế độ rõ ràng vẫn được ưu tiên. Nên kiểm tra luồng xin quyền khi nâng cấp công cụ tự động chạy không có người trực.</p><p><a href="https://github.com/QwenLM/qwen-code/releases/tag/v0.35.1">Nguồn chính thức</a> · <a href="https://github.com/QwenLM/qwen-code/pull/23178">Chi tiết thay đổi SDK</a></p>]]></content:encoded>
+</item>
 <item>
 <title>Higgsfield bắt đầu nhận phim Arena Zero, giải chính 50.000 USD</title>
 <link>https://higgsfield.ai/contests/arena-zero</link>
