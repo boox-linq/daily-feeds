@@ -6,7 +6,39 @@
 <description>Tin AI về lập trình, tạo video và kiếm tiền.</description>
 <language>vi</language>
 <atom:link href="https://boox-linq.github.io/daily-feeds/ai.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Fri, 01 Jan 2027 01:04:48 GMT</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 01:00:52 GMT</lastBuildDate>
+<item>
+<title>OpenClaw 2026.12.27 cho thử model qua OpenRouter không cần thẻ</title>
+<link>https://github.com/openclaw/openclaw/releases/tag/v2026.12.27</link>
+<guid isPermaLink="true">https://github.com/openclaw/openclaw/releases/tag/v2026.12.27</guid>
+<pubDate>Fri, 01 Jan 2027 15:43:47 GMT</pubDate>
+<description>Khi chưa có kết nối AI, người dùng có thể chọn “No, start free” trong trình thiết lập OpenClaw trên web hoặc terminal. OpenClaw chỉ đổi model mặc định sau khi nhận phản hồi thành công. Có hạn mức ngày, một số model có thể dùng tin nhắn để huấn luyện và model dự phòng trả phí đã cấu hình vẫn có thể phát sinh chi phí.</description>
+<content:encoded><![CDATA[<p>Khi chưa có kết nối AI, người dùng có thể chọn “No, start free” trong trình thiết lập OpenClaw trên web hoặc terminal. OpenClaw chỉ đổi model mặc định sau khi nhận phản hồi thành công. Có hạn mức ngày, một số model có thể dùng tin nhắn để huấn luyện và model dự phòng trả phí đã cấu hình vẫn có thể phát sinh chi phí.</p><p><a href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.27">Nguồn chính thức</a> · <a href="https://github.com/openclaw/openclaw/blob/main/CHANGELOG/2026.12.27.md">Chi tiết thay đổi</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Kling 4.5 Preview 1080p từ 0,043 USD/giây cho người dùng mới</title>
+<link>https://x.com/Kling_ai/status/2139013781112193156</link>
+<guid isPermaLink="true">https://x.com/Kling_ai/status/2139013781112193156</guid>
+<pubDate>Fri, 01 Jan 2027 15:00:00 GMT</pubDate>
+<description>Kling AI áp dụng ưu đãi trên web và ứng dụng từ 22:00 ngày 01/01 đến 15:00 ngày 29/01/2027, giờ Việt Nam. Ở mức giá khởi điểm, một đoạn 10 giây tương đương 0,43 USD cho một lần tạo, chưa tính các lần làm lại. Công bố không nêu mức giá này cho API hay tài khoản cũ.</description>
+<content:encoded><![CDATA[<p>Kling AI áp dụng ưu đãi trên web và ứng dụng từ 22:00 ngày 01/01 đến 15:00 ngày 29/01/2027, giờ Việt Nam. Ở mức giá khởi điểm, một đoạn 10 giây tương đương 0,43 USD cho một lần tạo, chưa tính các lần làm lại. Công bố không nêu mức giá này cho API hay tài khoản cũ.</p><p><a href="https://x.com/Kling_ai/status/2139013781112193156">Nguồn chính thức</a></p>]]></content:encoded>
+</item>
+<item>
+<title>DeepSeek Harness 0.4.1-alpha.2: xóa phiên cũng xóa lịch đi kèm</title>
+<link>https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.1-alpha.2</link>
+<guid isPermaLink="true">https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.1-alpha.2</guid>
+<pubDate>Fri, 01 Jan 2027 09:59:37 GMT</pubDate>
+<description>Bản thử nghiệm DeepSeek Harness bổ sung chức năng xóa phiên cùng các agent con, hội thoại phụ và tác vụ định kỳ liên quan. Trước khi dọn lịch sử, nên kiểm tra xem phiên còn lịch nào cần giữ. Bản này cũng sửa lỗi kết nối khi hướng dẫn của máy chủ MCP quá dài.</description>
+<content:encoded><![CDATA[<p>Bản thử nghiệm DeepSeek Harness bổ sung chức năng xóa phiên cùng các agent con, hội thoại phụ và tác vụ định kỳ liên quan. Trước khi dọn lịch sử, nên kiểm tra xem phiên còn lịch nào cần giữ. Bản này cũng sửa lỗi kết nối khi hướng dẫn của máy chủ MCP quá dài.</p><p><a href="https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.1-alpha.2">Nguồn chính thức</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Qwen Code 0.36.0 yêu cầu duyệt thêm một số lệnh chỉ đọc</title>
+<link>https://github.com/QwenLM/qwen-code/releases/tag/v0.36.0</link>
+<guid isPermaLink="true">https://github.com/QwenLM/qwen-code/releases/tag/v0.36.0</guid>
+<pubDate>Fri, 01 Jan 2027 07:03:35 GMT</pubDate>
+<description>Qwen Code yêu cầu phê duyệt khi lệnh shell chỉ đọc dùng tùy chọn mà công cụ không nhận diện hoặc đọc đường dẫn ngoài cả vùng làm việc và thư mục sản phẩm. Trong Web Shell, Reload runtime áp dụng thay đổi về quyền, chế độ duyệt, công cụ, hook và skill cho cả phiên ACP đang mở. Có thể kiểm tra ngay quy tắc mới mà không phải tạo phiên khác.</description>
+<content:encoded><![CDATA[<p>Qwen Code yêu cầu phê duyệt khi lệnh shell chỉ đọc dùng tùy chọn mà công cụ không nhận diện hoặc đọc đường dẫn ngoài cả vùng làm việc và thư mục sản phẩm. Trong Web Shell, Reload runtime áp dụng thay đổi về quyền, chế độ duyệt, công cụ, hook và skill cho cả phiên ACP đang mở. Có thể kiểm tra ngay quy tắc mới mà không phải tạo phiên khác.</p><p><a href="https://github.com/QwenLM/qwen-code/releases/tag/v0.36.0">Nguồn chính thức</a></p>]]></content:encoded>
+</item>
 <item>
 <title>OpenClaw 2026.12.25 tránh ghi đè bản lưu mới hơn khi đồng bộ từ sandbox</title>
 <link>https://github.com/openclaw/openclaw/releases/tag/v2026.12.25</link>
